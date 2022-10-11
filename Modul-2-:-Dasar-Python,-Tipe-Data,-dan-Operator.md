@@ -236,27 +236,22 @@ Misalkan, pada contoh berikut ini:
 
 `````python
 a = 10
-b = 3
+b = 2
 c = a / b
 
-print(c) #output: 3,3333333
+print(c) #output: 5.0
 `````
 
-Pembagian nilai `a` dan `b` menghasilkan 3,3333333 (float). Mengapa demikian?
-
-Karena nilai `a` dan `b` belom didefinisikan sebagai interger, maka hasilnya pun berupa float.
-
-Bagaimana agar hasilnya ada tidak ada komanya?
-
-Tentu kita harus merubah tipe variabel `a` dan `b` dalam variabel `c` menjadi interger dulu, baru setelah itu dibagi.
+Kenapa outputnya berupa `float`? Hal ini dikarenakan nilai pengembalian dari operasi pembagian pada Python pasti berupa floating point. Terkadang, spesifikasi program meminta kita untuk mengubahnya menjadi bilangan bulat (integer). Caranya adalah dengan melakukan _type conversion_, seperti pada perbaikan kode di bawah ini:
 
 `````python
 a = 10
-b = 3
-c = int(a/b) #output: 3
+b = 2
+c = int(a / b)
 
-print(c)
+print(c) #output: 5
 `````
+
 #### > Fungsi-fungsi untuk mengubah tipe data:
 
 * `int()` untuk mengubah menjadi integer;
@@ -271,32 +266,27 @@ print(c)
 
 # 1.3 Input dan Output 
 
-Input adalah masukan yang kita berikan ke program.
-
-Program akan memprosesnya dan menampilkan hasil outputnya.
-
-Input, proses, dan output adalah inti dari semua program komputer.
+Input adalah masukan yang kita berikan ke program. Program akan memprosesnya dan menampilkan hasil outputnya. Input, proses, dan output adalah inti dari semua program komputer.
 
 ## - Cara Mengambil Input dari keyboard 
 
-Python sudah menyediakan fungsi `input()` dan `raw_input()` untuk mengambil inputan dari keyboard.
+Python sudah menyediakan fungsi `input()` untuk mengambil inputan dari user.
  
 _Contoh_ : 
 
 `````python
-nama_variabel = input("Masukan Teks : ")
+nama_variabel = input("Masukan nilai : ")
 `````
-Artinya, teks yang kita inputkan dari keyboard akan disimpan ke dalam nama_variabel. 
+Artinya, nilai yang diberikan oleh user akan disimpan ke dalam `nama_variabel`. Namun, nilai yang disimpan tersebut secara 'default' adalah bertipe data string (`str`). Apabila kita membutuhkan nilai input yang bertipe data `int`, `float`, atau tipe data selain string, maka kita hanya tinggal melakukan _type conversion_ sesuai tipe data yang kita inginkan. Contoh:
 
-> Apa perbedaan fungsi input() dengan raw_input()?
-Fungsi input() digunakan untuk mengambil data angka. Sedangkan raw_input() untuk mengambil teks.
-Pada Python3 cukup menggunakan fungsi input() saja, karena fungsi raw_input() sudah digabungkan di sana.
+`````python
+input_integer = int(input("Masukan nilai : "))
+input_float = float(input("Masukkan nilai: "))
+`````
 
 ## - Cara menampilkan output 
 
-Seperti yang kita sudah ketahui pada contoh-contoh sebelumnya.
-
-Untuk menampilkan output teks, kita menggunakan fungsi `print()`. 
+Seperti yang kita sudah ketahui pada contoh-contoh sebelumnya. Untuk menampilkan output teks, kita menggunakan fungsi `print()`. 
 
 `````python
 variabel = "ini string"
@@ -319,7 +309,7 @@ print("Halo aku,", nama)
 print("Halo aku, {} salam kenal".format(nama))
 print("Halo aku, %s" % nama) 
 
-#menuliskan interger dan float dalam format 
+# menuliskan integer dan float dalam format 
 
 umur = 30
 berat_badan = 79.59
@@ -327,13 +317,7 @@ berat_badan = 79.59
 print("Halo aku, %s umurku %d dan berat badanku % kg" % (nama,umur,berat_badan))
 `````
 
-Fungsi `format()` akan menggabungkan isi variabel dengan teks.
-
-Tanda `{}` akan otomatis diganti sesuai dengan nilai yang kita inputkan ke variabel nama.
-
-Penggabungan teks dan variabel cara lama menggunakan simbol persen `%`
-
-Tanda `%s` untuk tipe data teks, `%d` untuk angka (desimal), dan `%f` untuk bilangan pecahan
+Fungsi `format()` akan menggabungkan isi variabel dengan teks. Tanda `{}` akan otomatis diganti sesuai dengan nilai yang kita inputkan ke variabel nama. Penggabungan teks dan variabel cara lama menggunakan simbol persen `%`. Tanda `%s` untuk tipe data teks, `%d` untuk angka (desimal), dan `%f` untuk bilangan pecahan (format ini mengikuti C style).
 
 # 1.4 Operator
 
@@ -350,7 +334,7 @@ Ada enam jenis operator dalam pemrograman yang wajib diketahui:
 
 ## 1. Aritmatika
 
-Opeartor aritmatika termasuk dalam operator yang paling sering digunakan dalam pemrograman. 
+Operator aritmatika termasuk dalam operator yang paling sering digunakan dalam pemrograman. 
 
 Operator | Contoh | Penjelasan
 -- | -- | --
@@ -360,7 +344,7 @@ Perkalian `*` | 2 * 4 = 8 | Mengalikan operan/bilangan
 Pembagian `/` | 10 / 5 = 2 | Untuk membagi operan di sebelah kiri menggunakan operan di sebelah kanan
 Sisa Bagi `%` | 11 % 2 = 1 | Mendapatkan sisa pembagian dari operan di sebelah kiri operator ketika dibagi oleh operan di sebelah kanan
 Pangkat `**` | 8 ** 2 = 64 | Memangkatkan operan disebelah kiri operator dengan operan di sebelah kanan operator
-Pembagian Bulat `//` | 10 // 3 = 3 | Sama seperti pembagian. Hanya saja angka dibelakang koma dihilangkan
+Pembagian Floor `//` | 10 // 3 = 3 | Sama seperti pembagian. Hanya saja hasilnya dibulatkan ke bawah.
 
 _Contoh_ : 
 
@@ -495,11 +479,7 @@ menghasilkan output :
 
 # 4. Logika
 
-Operator logika adalah operator yang sangat penting. 
-
-Operator ini sangat berkaitan erat dengan operator perbandingan. 
-
-Dan kedua-duanya juga mengembalikan nilai dengan tipe data yang sama yaitu boolean. 
+Operator logika adalah operator yang sangat penting. Operator ini sangat berkaitan erat dengan operator perbandingan. Dan kedua-duanya juga mengembalikan nilai dengan tipe data yang sama yaitu boolean. 
 
 Simbol | Tugas | Contoh
 -- | -- | --
@@ -525,14 +505,12 @@ menghasilkan output :
 
 ## 5. Keanggotaan 
 
-Python adalah bahasa pemrograman yang terbilang unik, ia memiliki operator khusus atau juga sering dinamakan sebagai operator spesial. 
-
-Dinamakan spesial karena memang operator ini hanya ada di Python dan tidak ada di bahasa pemrograman lainnya.
+Python adalah bahasa pemrograman yang terbilang unik, ia memiliki operator khusus atau juga sering dinamakan sebagai operator spesial. Dinamakan spesial karena memang operator ini hanya ada di Python dan tidak ada di bahasa pemrograman lainnya.
 
 Simbol | Tugas
 -- | --
-`in` | Bernilai true jika suatu nilai ada di dalam sequence
-`not in` | Bernilai false jika suatu nilai tidak ada di dalam sequence
+`in` | Bernilai True jika suatu nilai ada di dalam sequence
+`not in` | Bernilai True jika suatu nilai tidak ada di dalam sequence
 
 _Contoh_ : 
 
@@ -575,18 +553,12 @@ menghasilkan output :
 
 ## 6. Identitas
 
-Selain operator keanggotaan, python juga masih memiliki operator spesial lainnya: yaitu operator identitas. 
-
-Operator ini didefinisikan dengan `is` dan `is not`.
-
-Tugasnya adalah untuk mengetahui apakah dua buah variabel memiliki nilai yang sama dan posisi yang sama di dalam memori. 
-
-Karena tidak semua nilai yang sama memiliki tempat / posisi yang sama di dalam memori.
+Selain operator keanggotaan, python juga masih memiliki operator spesial lainnya: yaitu operator identitas. Operator ini didefinisikan dengan `is` dan `is not`. Tugasnya adalah untuk mengetahui apakah dua buah variabel memiliki nilai yang sama dan posisi yang sama di dalam memori. Karena tidak semua nilai yang sama memiliki tempat / posisi yang sama di dalam memori.
 
 Simbol | Tugas
 -- | --
-`is` | Bernilai true jika dua variabel bersifat identik baik dari segi nilai mau pun penempatan lokasi di memory
-`is not` | Bernilai false jika dua variabel tidak identik baik dari segi nilai mau pun penempatan lokasi di memory
+`is` | Bernilai true jika dua variabel bersifat identik baik dari segi nilai maupun penempatan lokasi di memory
+`is not` | Bernilai false jika dua variabel tidak identik baik dari segi nilai maupun penempatan lokasi di memory
 
 `````python
 a = 5
@@ -600,7 +572,6 @@ nama_b = 'budi'
 print('a is b:', a is b)
 # output False
 print('a is not b:', a is not b)
-
 # output False
 print('list_a is list_b:', list_a is list_b)
 # output True
@@ -618,31 +589,23 @@ menghasilkan output :
 >Kita coba perhatikan output dari kode program di atas. Dari 3 pasang variabel yang kita tes, masing-masing memiliki nilai yang sama.
 
 * Variabel a dan b sama-sama memiliki nilai 5. Dan ketika kita periksa, mereka equal dan identical. Alias interpreter python menaruh nilai dari kedua variabel tersebut pada lokasi yang sama dalam memory.
-
 * Pada pasangan kedua, variabel list_a dan list_b juga memiliki nilai yang sama. Setelah kita tes, ternyata mereka berdua tidak identical meskipun nilai mereka berdua equal. Artinya, interpreter python menaruh nilai dari 2 variabel tersebut pada tempat yang berbeda pada memory.
-
 * Untuk pasangan yang terakhir, variabel nama_a dan nama_b yang bertipe data string, mereka berdua memiliki nilai yang equal dan juga identical.
 
 ## 6. Bitwise 
 
-Operator terakhir yang akan kita bahasa dalam pertemuan ini adalah operator bitwise.
-
-Operator bitwise adalah operator yang berhubungan dengan angka-angka biner.
-
-Angka-angka biner adalah angka 0 dan 1. Dan pada hakikatnya hanya ini lah angka yang dipahami oleh mesin.
-
-Sebelum kita mulai, kita bisa mengetahui nilai biner dari suatu angka desimal dengan melakukan perintah format() dengan parameter kedua berupa string '08b'. 
+Operator terakhir yang akan kita bahasa dalam pertemuan ini adalah operator bitwise. Operator bitwise adalah operator yang berhubungan dengan angka-angka biner. Angka-angka biner adalah angka yang terdiri dari 0 dan 1. Dan pada hakikatnya hanya ini lah angka yang dipahami oleh mesin. Sebelum kita mulai, kita bisa mengetahui nilai biner dari suatu angka desimal dengan melakukan perintah format() dengan parameter kedua berupa string '08b'. 
 
 Simbol | Nama | Tugas
 -- | -- | --
 `&` | Bitwise AND | Mengembalikan bit 1 jika dua bit bernilai 1
-`\`| Bitwise OR | Mengembalikan bit 1 jika salah satu bit bernilai 1
-`^` | Bitwise XOR | Mengembalikan bit 1 jika hanya satu bit saja yang bernilai 1
+`\`| Bitwise OR | Mengembalikan bit 1 jika setidaknya salah satu bit bernilai 1
+`^` | Bitwise XOR | Mengembalikan bit 1 jika hanya jika satu bit saja yang bernilai 1
 `-` | Bitwise NOT | Membalikkan semua bit
 `>>` | Bitwise right shift | Menggeser bit ke kanan dengan mendorong salinan digit sebelah kiri dan membiarkan digit sebalah kanan terlepas
 `<<` | Bitwise left shift | Menggeser bit ke kiri dengan mendorong digit 0 dan membiarkan bit paling kiri terlepas
 
-sebelum ke contoh, kita belajar demonstrasi menggunakan python mode interaktif : 
+Sebelum ke contoh, kita belajar demonstrasi menggunakan Python mode interaktif : 
 
 `````python 
 # biner dari angka 0
@@ -661,7 +624,7 @@ menghasilkan output :
 
 ![image](https://user-images.githubusercontent.com/87255839/195061602-ed7bf6c1-8969-422d-9c9c-2aa7a70b54c9.png)
 
-dari demonstrasi diatas kita bisa lanjut ke contoh : 
+dari demonstrasi di atas kita bisa lanjut ke contoh : 
 
 `````python 
 a = 1
