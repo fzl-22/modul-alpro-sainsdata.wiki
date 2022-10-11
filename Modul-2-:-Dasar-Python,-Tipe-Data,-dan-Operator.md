@@ -138,13 +138,12 @@ agama = 'Islam'
 print(nama, jenis_kelamin, alamat, agama)
 `````
 akan menghasilkan output : 
+
 ![image](https://user-images.githubusercontent.com/87255839/194997145-31b1fd4a-a627-4b5d-aa97-4fcc44761a55.png)
 
-#### > Tipe data boolean
+#### > Tipe Data Boolean
 
-Tipe data boolean adalah tipe data yang hanya memiliki dua nilai yaitu `True` dan `False` atau `0` dan `1`.
-
-Dalam penulisan `True` dan `False` awalan harus menggunakan huruf kapital dan **tanpa tanda petik** `''` agar tipe data tidak bernilai string
+Tipe data boolean adalah tipe data yang hanya memiliki dua nilai yaitu `True` dan `False` atau `0` dan `1`. Dalam penulisan `True` dan `False`, awalan harus menggunakan huruf kapital dan **tanpa tanda petik** `''` agar tipe data tidak bernilai string.
 
 _Contoh_ : 
 
@@ -155,7 +154,7 @@ Gerak = False
 **_berikut contoh penggunaan tipe data_**
 
 `````python
-# Program bio data penduduk desa X
+# Program biodata penduduk desa X
 # membuat variabel beserta isinya (nilainya)
 nama = "Hartono"
 alamat = 'Mataram'
@@ -173,23 +172,23 @@ else:
     print ("Status: belum menikah")
 `````
 
-meghasilkan output : 
+Kode di atas akan menghasilkan output : 
 
 ![image](https://user-images.githubusercontent.com/87255839/195006298-51854f20-254b-47ce-9116-48c9c343d1dd.png)
 
 #### > Tipe data Lainnya 
 
-Tipe Data | Contoh | Penjelasan
--- | -- | --
-Boolean | True atau False | Menyatakan benar True yang bernilai 1, atau salah False yang bernilai 0
-String | "Ayo belajar Python" | Menyatakan karakter/kalimat bisa berupa huruf angka, dll (diapit tanda " atau ')
-Integer | 25 atau 1209 | Menyatakan bilangan bulat
-Float | 3.14 atau 0.99 | Menyatakan bilangan yang mempunyai koma
-Hexadecimal | 9a atau 1d3 | Menyatakan bilangan dalam format heksa (bilangan berbasis 16)
-Complex | 1 + 5j | Menyatakan pasangan angka real dan imajiner
-List | ['xyz', 786, 2.23] | Data untaian yang menyimpan berbagai tipe data dan isinya bisa diubah-ubah
-Tuple | ('xyz', 768, 2.23) | Data untaian yang menyimpan berbagai tipe data tapi isinya tidak bisa diubah
-Dictionary | {'nama': 'adi','id':2} | Data untaian yang menyimpan berbagai tipe data berupa pasangan penunjuk dan nilai
+Tipe Data | Keyword | Contoh | Penjelasan
+-- | -- | -- | --
+Boolean | `bool` | True atau False | Menyatakan benar (`True`) yang bernilai 1, atau salah (`False`) yang bernilai 0
+String | `str` | "Ayo belajar Python" | Menyatakan karakter/kalimat bisa berupa huruf angka, dll (diapit tanda " atau ')
+Integer | `int` | 25 atau 1209 | Menyatakan bilangan bulat
+Float | `float` | 3.14 atau 0.99 | Menyatakan bilangan yang mempunyai koma.
+Hexadecimal | `hex` | 9a atau 1d3 | Menyatakan bilangan dalam format heksa (bilangan berbasis 16)
+Complex | `complex` | 1 + 5j | Menyatakan pasangan angka real dan imajiner
+List | [...] | ['xyz', 786, 2.23] | Data untaian yang menyimpan berbagai tipe data dan isinya bisa diubah-ubah
+Tuple | (...) | ('xyz', 768, 2.23) | Data untaian yang menyimpan berbagai tipe data tapi isinya tidak bisa diubah
+Dictionary | {...} | {'nama': 'adi','id':2} | Data untaian yang menyimpan berbagai tipe data berupa pasangan penunjuk dan nilai
 
 _Contoh_ : 
 
