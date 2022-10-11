@@ -186,9 +186,9 @@ Integer | `int` | 25 atau 1209 | Menyatakan bilangan bulat
 Float | `float` | 3.14 atau 0.99 | Menyatakan bilangan yang mempunyai koma.
 Hexadecimal | `hex` | 9a atau 1d3 | Menyatakan bilangan dalam format heksa (bilangan berbasis 16)
 Complex | `complex` | 1 + 5j | Menyatakan pasangan angka real dan imajiner
-List | [...] | ['xyz', 786, 2.23] | Data untaian yang menyimpan berbagai tipe data dan isinya bisa diubah-ubah
-Tuple | (...) | ('xyz', 768, 2.23) | Data untaian yang menyimpan berbagai tipe data tapi isinya tidak bisa diubah
-Dictionary | {...} | {'nama': 'adi','id':2} | Data untaian yang menyimpan berbagai tipe data berupa pasangan penunjuk dan nilai
+List | `list` | ['xyz', 786, 2.23] | Data untaian yang menyimpan berbagai tipe data dan isinya bisa diubah-ubah
+Tuple | `tuple` | ('xyz', 768, 2.23) | Data untaian yang menyimpan berbagai tipe data tapi isinya tidak bisa diubah
+Dictionary | `dict` | {'nama': 'adi','id':2} | Data untaian yang menyimpan berbagai tipe data berupa pasangan penunjuk dan nilai
 
 _Contoh_ : 
 
@@ -236,24 +236,22 @@ Misalkan, pada contoh berikut ini:
 
 `````python
 a = 10
-b = 3
+b = 2
 c = a / b
 
-print(c) #output: 3,3333333
+print(c) #output: 5.0
 `````
 
-Pembagian nilai `a` dan `b` menghasilkan 3,3333333 (float). Mengapa demikian?
+Pembagian nilai `a` dan `b` menghasilkan 5.0 (bertipe data `float`). Mengapa demikian? Karena nilai pengembalian dari operasi pembagian pasti bertipe data `float`.
 
-Karena nilai `a` dan `b` belom didefinisikan sebagai interger, maka hasilnya pun berupa float.
+Namun, terkadang spesifikasi program meminta kita untuk
 
-Bagaimana agar hasilnya ada tidak ada komanya?
-
-Tentu kita harus merubah tipe variabel `a` dan `b` dalam variabel `c` menjadi interger dulu, baru setelah itu dibagi.
+Tentu kita harus merubah tipe variabel `a` dan `b` menjadi bilangan pecahan `(float)` dulu, baru setelah itu dibagi.
 
 `````python
 a = 10
 b = 3
-c = int(a/b) #output: 3
+c = float(a) / float(b) #output: 3.3333333333333335
 
 print(c)
 `````
