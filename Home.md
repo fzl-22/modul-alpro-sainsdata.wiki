@@ -1,7 +1,9 @@
 # Modul Praktikum Algoritma dan Pemrograman, Sains Data
 
 # Daftar Isi
-## Modul 1. Pengenalan Algoritma, Python, dan Anaconda
-* Pengenalan Algoritma dan Pemrograman
-* Pengenalan Bahasa Pemrograman Python
-* Pengenalan IDE Anaconda
+## Modul 1. Dasar Python, Tipe Data, dan Operator
+* Aturan Penulisan Syntax
+* Variabel dan Tipe Data
+* Input dan Output
+* Operator dalam Python
+* Soal Pemanasan 
