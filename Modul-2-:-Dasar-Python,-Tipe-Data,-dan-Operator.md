@@ -64,9 +64,7 @@ _Contoh_ :
 
 ## - Variabel 
 
-Variabel merupakan tempat menyimpan data, sedangkan tipe data adalah jenis data yang tersimpan dalam variabel.
-
-Variabel bersifat _mutable_, artinya nilainya bisa berubah-ubah.
+Variabel merupakan tempat menyimpan data, sedangkan tipe data adalah jenis data yang tersimpan dalam variabel. Variabel bersifat _mutable_, artinya nilainya bisa berubah-ubah.
 
 ### > Cara membuat variabel dalam Python 
 
@@ -94,47 +92,38 @@ dan akan menghasilkan output
 
 ### > Aturan menulis variabel
 
-- Nama variabel boleh diawali menggunakan huruf atau garis bawah `_` 
+- Nama variabel boleh diawali menggunakan huruf atau garis bawah `_`. Contoh: `nama, _nama, namaKu, nama_variabel`
+- Karakter selanjutnya dapat berupa huruf, garis bawah `_` atau angka. Contoh: `__nama, n2, nilai1`
+- Variabel tidak boleh dimulai dengan angka ataupun simbol.
+- Variabel tidak boleh berupa kata kunci (_keyword_) yang ada dalam Python 
 
-contoh: `nama, _nama, namaKu, nama_variabel`
-
-- Karakter selanjutnya dapat berupa huruf, garis bawah `_` atau angka, 
-
-contoh: `__nama, n2, nilai1`
-
-- Variabel tidak boleh dimulai dengan angka ataupun symbol 
-
-- Variabel tidak boleh berupa kata kunci yang ada dalam python 
-
-contoh: 
+Yang dimaksud keyword contohnya adalah sebagai berikut: 
 `````python
 if, else, while, for, dan masih banyak lagi
 `````
+
 ## - Tipe Data 
 
-Tipe data adalah suatu media atau memori pada komputer yang digunakan untuk menampung informasi.
-
-Python sendiri mempunyai tipe data yang cukup unik bila kita bandingkan dengan bahasa pemrograman yang lain.
+Tipe data adalah jenis-jenis nilai yang dapat ditampung oleh variabel. Python sendiri mempunyai tipe data yang cukup unik bila kita bandingkan dengan bahasa pemrograman yang lain.
 
 Macam-macam **Tipe Data** dalam python : 
-#### > Tipe data angka 
+#### > Tipe Data Angka 
 
-* int (Integer): bilangan bulat, contoh : `32, 22, 12, 10, dsb`.
-
-* float: bilangan pecahan, contoh : `1.3, 4.2, 22.3, dsb`.
+* `int` (_integer_): bilangan bulat, contoh : `32, 22, 12, 10, dsb`.
+* `float` (_floating point_): bilangan real, contoh : `1.3, 4.2, 22.3, dsb`.
 
 _Contoh_ : 
 
 `````python
-ini_interger = 69 #tipe int
+ini_integer = 69 #tipe int
 ini_float = 23.12 #float
 ini_eksponen = 3e3 #float 3000.0, huruf e artinya eksponen 10
 `````
 
-#### > Tipe data teks 
+#### > Tipe Data Teks 
 
-* Char: Karakter, contoh `'R'`.
-* String: Kumpulan karakter, contoh `"aku lagi makan"`.
+* `char` (_character_): Karakter, contoh `'R'`.
+* `str` (_string_): Kumpulan karakter, contoh `"aku lagi makan"`.
 
 Penulisan tipe data teks harus diapit dengan tanda petik. Bisa menggunakan petik tunggal `('...')`, ganda `("...")`, dan tiga `('''...''' atau """...""")`.
 
@@ -144,13 +133,11 @@ _Contoh_ :
 nama = "Ivan"
 jenis_kelamin = 'L'
 alamat = """ Jl. Suka Karya, No 32. RT Kode, Kelurahan Mawar, Jakarta """
-agama = 'islam'
+agama = 'Islam'
 
-print(nama,jenis_kelamin,alamat,agama)
+print(nama, jenis_kelamin, alamat, agama)
 `````
-
 akan menghasilkan output : 
-
 ![image](https://user-images.githubusercontent.com/87255839/194997145-31b1fd4a-a627-4b5d-aa97-4fcc44761a55.png)
 
 #### > Tipe data boolean
