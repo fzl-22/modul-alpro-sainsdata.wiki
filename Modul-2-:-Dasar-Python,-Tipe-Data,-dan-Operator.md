@@ -239,21 +239,21 @@ a = 10
 b = 3
 c = a / b
 
-print(c) #output: 3
+print(c) #output: 3,3333333
 `````
 
-Pembagian nilai `a` dan `b` menghasilkan 3 (integer). Mengapa demikian?
+Pembagian nilai `a` dan `b` menghasilkan 3,3333333 (float). Mengapa demikian?
 
-Karena nilai `a` dan `b` bertipe integer, maka hasilnya pun berupa integer.
+Karena nilai `a` dan `b` belom didefinisikan sebagai interger, maka hasilnya pun berupa float.
 
-Bagaimana agar hasilnya ada komanya?
+Bagaimana agar hasilnya ada tidak ada komanya?
 
-Tentu kita harus merubah tipe variabel `a` dan `b` menjadi bilangan pecahan `(float)` dulu, baru setelah itu dibagi.
+Tentu kita harus merubah tipe variabel `a` dan `b` dalam variabel `c` menjadi interger dulu, baru setelah itu dibagi.
 
 `````python
 a = 10
 b = 3
-c = float(a) / float(b) #output: 3.3333333333333335
+c = int(a/b) #output: 3
 
 print(c)
 `````
