@@ -663,6 +663,15 @@ menghasilkan output :
 
 # 1.5 Soal Pemanasan 
 
+Buatlah program menghitung luas dan keliling lingkaran dengan metode input dan menggunakan konsep ketetapan matematika ! 
+
+contoh output : 
+```
+Masukan Jari-jari lingkaran : 32
+Luas lingkaran =  3216 cm persegi
+Keliling lingkaran =  201 cm
+```
+
  
 
 
