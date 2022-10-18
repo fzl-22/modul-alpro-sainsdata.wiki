@@ -7,7 +7,7 @@
   - Percabangan Bersarang (_Nested Conditional_)
 
 # Definisi Percabangan
-Percabangan merupakan salah satu _control flow_, yaitu cara kita mengatur jalannya perintah dan pemanggilan fungsi dalam suatu program. Dengan menggunakan percabangan, maka program dapat menjadi lebih 'pintar' karena dapat membuat keputusan berdasarkan kondisi yang diberikan. Agar dapat lebih mudah dipahami, berikut adalah contoh percabangan di dunia nyata:
+Percabangan merupakan salah satu _control flow_ (selain percabangan, ada juga perulangan), yaitu cara kita mengatur jalannya perintah dan pemanggilan fungsi dalam suatu program. Dengan menggunakan percabangan, maka program dapat menjadi lebih 'pintar' karena dapat membuat keputusan berdasarkan kondisi yang diberikan. Agar dapat lebih mudah dipahami, berikut adalah contoh percabangan di dunia nyata:
 
 ````````
 Jika (nilai siswa lebih dari 80), maka [siswa lulus].
