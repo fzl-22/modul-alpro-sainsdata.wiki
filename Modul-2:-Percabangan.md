@@ -41,14 +41,43 @@ Percabangan 'If' merupakan _single alternative selection_, karena hanya memiliki
 nilai = int(input("Masukkan Nilai Mahasiswa: "))
 
 if nilai > 80:
-    print("A")
+    print("Predikat A")
 print("Program telah selesai dijalankan")
 ````````
 
 Perhatikan bahwa dari contoh di atas, maka dapat disimpulkan bahwa cara kerja dari percabangan `if` adalah sebagai berikut:
-* Jika kondisi di dalam `if` bernilai `True`, maka perintah di dalamnya **akan dieksekusi**.
-* Jika kondisi di dalam `if` bernilai `False`, maka perintah di dalamnya **tidak akan dieksekusi**. 
+* Jika kondisi pada `if` bernilai `True`, maka perintah di dalamnya **akan dieksekusi**.
+* Jika kondisi pada `if` bernilai `False`, maka perintah di dalamnya **tidak akan dieksekusi**. 
 
 ## Percabangan 'If-Else' (_Double Alternative Selection_)
+
+Percabangan 'If-Else' merupakan _dual alternative selection_, karena memiliki dua pilihan keputusan. Perhatikan contoh berikut:
+
+`````````python
+nilai = int(input("Masukkan Nilai Mahasiswa: "))
+
+if nilai > 80:
+    print("Predikat A")
+else:
+    print("Predikat Bukan A")
+print("Program telah selesai dijalankan")
+`````````
+
+Dari contoh di atas, bisa disimpulkan bahwa cara kerja dari percabangan 'If-Else' adalah sebagai berikut:
+* Jika kondisi pada `if` bernilai `True`, maka **perintah di dalam `if` tersebut akan dieksekusi**.
+* Jika kondisi pada `if` bernilai `false`, maka **perintah di dalam `else` akan dieksekusi**.
+
+Dengan kata lain, kondisi `else` memeriksa kondisi selain dari kondisi `if`. Apabila kondisi di dalam if adalah `nilai > 80`, maka kondisi di dalam `else` secara otomatis akan menjadi `nilai <= 80`. Contoh lain untuk menggambarkan kondisi `else` adalah sebagai berikut:
+
+`````````python
+nilai = int(input("Masukkan Nilai Mahasiswa: "))
+
+if nilai > 80 and nilai <= 100:
+    print("Predikat A")
+else:
+    print("Predikat Bukan A")
+print("Program telah selesai dijalankan")
+`````````
+Maka, kondisi di dalam `else` secara otomatis akan menjadi `nilai <= 80 or nilai > 100`.
 
 ## Percabangan 'If-Elif-Else' (_Multiple Alternative Selection_)
