@@ -67,7 +67,7 @@ Dari contoh di atas, bisa disimpulkan bahwa cara kerja dari percabangan 'If-Else
 * Jika kondisi pada `if` bernilai `True`, maka **perintah di dalam `if` tersebut akan dieksekusi**.
 * Jika kondisi pada `if` bernilai `false`, maka **perintah di dalam `else` akan dieksekusi**.
 
-Dengan kata lain, kondisi `else` memeriksa kondisi selain dari kondisi `if`. Apabila kondisi di dalam if adalah `nilai > 80`, maka kondisi di dalam `else` secara otomatis akan menjadi `nilai <= 80`. Contoh lain untuk menggambarkan kondisi `else` adalah sebagai berikut:
+Dengan kata lain, kondisi `else` memeriksa kondisi selain dari kondisi `if`. Apabila kondisi di dalam `if` adalah `nilai > 80`, maka kondisi di dalam `else` secara otomatis akan menjadi `nilai <= 80`. Contoh lain untuk menggambarkan kondisi `else` adalah sebagai berikut:
 
 `````````python
 nilai = int(input("Masukkan Nilai Mahasiswa: "))
@@ -78,6 +78,26 @@ else:
     print("Predikat Bukan A")
 print("Program telah selesai dijalankan")
 `````````
-Maka, kondisi di dalam `else` secara otomatis akan menjadi `nilai <= 80 or nilai > 100`.
+Dari contoh di atas, maka kondisi di dalam `else` secara otomatis akan menjadi `nilai <= 80 or nilai > 100`.
 
-## Percabangan 'If-Elif-Else' (_Multiple Alternative Selection_)
+## Percabangan 'If-Elif-Else'
+
+Percabangan 'If-Elif-Else' merupakan _multiple alternative selection_, karena memiliki lebih dari dua pilihan keputusan. Sebagai pengetahuan tambahan, kepanjangan dari `elif` adalah 'else if'. Untuk mengetahui cara kerjanya, perhatikan contoh berikut:
+
+`````````python
+nilai = int(input("Masukkan Nilai Mahasiswa: "))
+
+if nilai > 80 and nilai <= 100:
+    print("Predikat A")
+elif nilai > 70 and nilai <= 80:
+    print("Predikat B")
+elif nilai > 60 and nilai <= 70:
+    print("Predikat C")
+elif nilai > 50 and nilai <= 60:
+    print("Predikat D")
+elif nilai >= 0 and nilai <= 50:
+    print("Predikat E")
+else:
+    print("Nilai tidak valid")
+print("Program telah selesai dijalankan")
+`````````
