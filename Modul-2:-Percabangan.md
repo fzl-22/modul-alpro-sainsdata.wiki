@@ -1,6 +1,9 @@
 # Daftar Isi
 * Definisi Percabangan
 * Percabangan dalam Bahasa Python
+  - Percabangan 'If'
+  - Percabangan 'If-Else'
+  - Percabangan 'If-Elif-Else'
 
 # Definisi Percabangan
 Percabangan merupakan salah satu _control flow_, yaitu cara kita mengatur jalannya perintah dan pemanggilan fungsi dalam suatu program. Dengan menggunakan percabangan, maka program dapat menjadi lebih 'pintar' karena dapat membuat keputusan berdasarkan kondisi yang diberikan. Agar dapat lebih mudah dipahami, berikut adalah contoh percabangan di dunia nyata:
