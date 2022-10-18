@@ -1,8 +1,6 @@
 # Daftar Isi
 * Definisi Percabangan
-* Percabangan 'If'
-* Percabangan 'If-Else'
-* Percabangan 'If-Elif-Else'
+* Percabangan dalam Bahasa Python
 
 # Definisi Percabangan
 Percabangan merupakan _control flow_ yang digunakan untuk menentukan keputusan. Dengan menggunakan percabangan, maka program dapat menjadi lebih 'pintar' karena dapat membuat keputusan berdasarkan kondisi yang diberikan. Agar dapat lebih mudah dipahami, berikut adalah contoh percabangan di dunia nyata:
@@ -14,8 +12,11 @@ Selain itu, [siswa tidak lulus].
 ````````
 
 Kata-kata di dalam tanda kurung (...) menandakan kondisi yang harus dipenuhi untuk agar perintah dalam tanda kurung siku [...] dapat dieksekusi.
-# Percabangan 'If'
 
-# Percabangan 'If-Else'
+# Percabangan dalam Bahasa Python
 
-# Percabangan 'If-Elif-Else'
+## Percabangan 'If'
+
+## Percabangan 'If-Else'
+
+## Percabangan 'If-Elif-Else'
