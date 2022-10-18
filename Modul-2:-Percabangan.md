@@ -138,3 +138,5 @@ else:
     print("Nilai tidak valid")
 print("Program telah selesai dijalankan")
 ````````
+
+Cara kerja percabangan bersarang (_nested conditional_) tetap sama dengan semua jenis percabangan yang telah dijelaskan sebelumnya. Perbedaannya hanya terletak pada tempatnya yang berada di dalam percabangan lain.
