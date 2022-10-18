@@ -17,7 +17,7 @@ Kata-kata di dalam tanda kurung (...) menandakan kondisi yang harus dipenuhi unt
 
 # Percabangan dalam Bahasa Python
 
-Dalam bahasa Python, percabangan dapat dituliskan menggunakan syntax utama `if`, `elif', dan `else` dengan format sebagai berikut:
+Dalam bahasa Python, percabangan dapat dituliskan menggunakan syntax utama `if`, `elif`, dan `else` dengan format sebagai berikut:
 
 ```````python
 if condition1:
