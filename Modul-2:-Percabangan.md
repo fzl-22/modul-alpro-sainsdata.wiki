@@ -46,8 +46,8 @@ print("Program telah selesai dijalankan")
 ````````
 
 Perhatikan bahwa dari contoh di atas, maka dapat disimpulkan bahwa cara kerja dari percabangan `if` adalah sebagai berikut:
-* Jika kondisi di dalam `if` bernilai `True`, maka perintah di dalamnya akan dieksekusi.
-* Jika kondisi di dalam `if` bernilai `False`, maka perintah di dalamnya tidak akan dieksekusi. 
+* Jika kondisi di dalam `if` bernilai `True`, maka perintah di dalamnya **akan dieksekusi**.
+* Jika kondisi di dalam `if` bernilai `False`, maka perintah di dalamnya **tidak akan dieksekusi**. 
 
 ## Percabangan 'If-Else' (_Double Alternative Selection_)
 
