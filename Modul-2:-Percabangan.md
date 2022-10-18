@@ -23,7 +23,7 @@ Dalam bahasa Python, percabangan dapat dituliskan menggunakan syntax utama `if`,
 if condition1:
     statement1
 elif condition2:
-    statement2:
+    statement2
 elif condition3:
     statement3
 else:
