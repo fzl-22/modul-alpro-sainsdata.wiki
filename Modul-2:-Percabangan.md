@@ -3,7 +3,7 @@
 * Percabangan dalam Bahasa Python
 
 # Definisi Percabangan
-Percabangan merupakan _control flow_ yang digunakan untuk menentukan keputusan. Dengan menggunakan percabangan, maka program dapat menjadi lebih 'pintar' karena dapat membuat keputusan berdasarkan kondisi yang diberikan. Agar dapat lebih mudah dipahami, berikut adalah contoh percabangan di dunia nyata:
+Percabangan merupakan salah satu _control flow_, yaitu cara kita mengatur jalannya perintah dan pemanggilan fungsi dalam suatu program. Dengan menggunakan percabangan, maka program dapat menjadi lebih 'pintar' karena dapat membuat keputusan berdasarkan kondisi yang diberikan. Agar dapat lebih mudah dipahami, berikut adalah contoh percabangan di dunia nyata:
 
 ````````
 Jika (nilai siswa lebih dari 80), maka [siswa lulus].
@@ -34,7 +34,20 @@ Penulisan format percabangan di atas memiliki syarat-syarat berikut:
 2. Penulisan kondisi diakhiri dengan tanda colon `:`.
 3. Statement-statement yang akan dieksekusi oleh suatu kondisi harus diberi indentasi.
 
-## Percabangan 'If' (_Single Alternative Selection_)
+## Percabangan 'If'
+Percabangan 'If' merupakan _single alternative selection_, karena hanya memiliki satu pilihan keputusan. Perhatikan contoh berikut:
+
+````````python
+nilai = int(input("Masukkan Nilai Mahasiswa: "))
+
+if nilai > 80:
+    print("A")
+print("Program telah selesai dijalankan")
+````````
+
+Perhatikan bahwa dari contoh di atas, maka dapat disimpulkan bahwa cara kerja dari percabangan `if` adalah sebagai berikut:
+* Jika kondisi di dalam `if` bernilai `True`, maka perintah di dalamnya akan dieksekusi.
+* Jika kondisi di dalam `if` bernilai `False`, maka perintah di dalamnya tidak akan dieksekusi. 
 
 ## Percabangan 'If-Else' (_Double Alternative Selection_)
 
