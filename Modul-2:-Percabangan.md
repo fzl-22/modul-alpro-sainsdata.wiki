@@ -49,7 +49,7 @@ Perhatikan bahwa dari contoh di atas, maka dapat disimpulkan bahwa cara kerja da
 * Jika kondisi pada `if` bernilai `True`, maka perintah di dalamnya **akan dieksekusi**.
 * Jika kondisi pada `if` bernilai `False`, maka perintah di dalamnya **tidak akan dieksekusi**. 
 
-## Percabangan 'If-Else' (_Double Alternative Selection_)
+## Percabangan 'If-Else'
 
 Percabangan 'If-Else' merupakan _dual alternative selection_, karena memiliki dua pilihan keputusan. Perhatikan contoh berikut:
 
@@ -101,3 +101,8 @@ else:
     print("Nilai tidak valid")
 print("Program telah selesai dijalankan")
 `````````
+Dari program di atas, dapat disimpulkan bahwa cara kerja percabangan 'If-Elif-Else' adalah sebagai berikut:
+* Jika kondisi pada `if` bernilai `True`, maka **perintah di dalam `if` tersebut akan dieksekusi**.
+* Jika kondisi pada `if` bernilai `False`, maka **kondisi dalam `elif` akan diperiksa**.
+* Jika kondisi dalam `elif` bernilai `True`, maka perintah di dalamnya akan dieksekusi. Apabila bernilai `False`, maka _sequence_ selanjutnya akan dijalankan (apabila sequence selanjutnya adalah `elif` juga, maka ulangi langkah yang sama untuk `elif` tersebut).
+* Apabila statement `else` ditambahkan di akhir, maka perintah di dalamnya akan dieksekusi ketika semua kondisi di dalam `if` dan `elif` bernilai `False`.
