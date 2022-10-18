@@ -39,7 +39,7 @@ Penulisan format percabangan di atas memiliki syarat-syarat berikut:
 3. Statement-statement yang akan dieksekusi oleh suatu kondisi harus diberi indentasi.
 
 ## Percabangan 'If'
-Percabangan 'If' merupakan _single alternative selection_, karena hanya memiliki satu pilihan keputusan. Perhatikan contoh berikut:
+**Percabangan 'If'** merupakan _single alternative selection_, karena hanya memiliki satu pilihan keputusan. Perhatikan contoh berikut:
 
 ````````python
 nilai = int(input("Masukkan Nilai Mahasiswa: "))
@@ -55,7 +55,7 @@ Perhatikan bahwa dari contoh di atas, maka dapat disimpulkan bahwa cara kerja da
 
 ## Percabangan 'If-Else'
 
-Percabangan 'If-Else' merupakan _dual alternative selection_, karena memiliki dua pilihan keputusan. Perhatikan contoh berikut:
+**Percabangan 'If-Else'** merupakan _dual alternative selection_, karena memiliki dua pilihan keputusan. Perhatikan contoh berikut:
 
 `````````python
 nilai = int(input("Masukkan Nilai Mahasiswa: "))
@@ -86,7 +86,7 @@ Dari contoh di atas, maka kondisi di dalam `else` secara otomatis akan menjadi `
 
 ## Percabangan 'If-Elif-Else'
 
-Percabangan 'If-Elif-Else' merupakan _multiple alternative selection_, karena memiliki lebih dari dua pilihan keputusan. Sebagai pengetahuan tambahan, kepanjangan dari `elif` adalah 'else if'. Untuk mengetahui cara kerjanya, perhatikan contoh berikut:
+**Percabangan 'If-Elif-Else'** merupakan _multiple alternative selection_, karena memiliki lebih dari dua pilihan keputusan. Sebagai pengetahuan tambahan, kepanjangan dari `elif` adalah 'else if'. Untuk mengetahui cara kerjanya, perhatikan contoh berikut:
 
 `````````python
 nilai = int(input("Masukkan Nilai Mahasiswa: "))
@@ -113,7 +113,7 @@ Dari program di atas, dapat disimpulkan bahwa cara kerja percabangan 'If-Elif-El
 
 ## Percabangan Bersarang (_Nested Conditional_)
 
-Percabangan bersarang (_nested conditional_) adalah kasus ketika ada percabangan di dalam suatu percabangan. Kasus ini akan terjadi apabila terdapat percabangan lain di dalam perintah dari suatu percabangan. Agar lebih jelas, perhatikan kode program di bawah ini:
+**Percabangan bersarang** (_nested conditional_) adalah kasus ketika ada percabangan di dalam suatu percabangan. Kasus ini akan terjadi apabila terdapat percabangan lain di dalam perintah dari suatu percabangan. Agar lebih jelas, perhatikan kode program di bawah ini:
 
 ````````python
 nilai = int(input("Masukkan Nilai Mahasiswa: "))
