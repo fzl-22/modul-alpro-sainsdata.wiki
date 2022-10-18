@@ -31,7 +31,7 @@ else:
 ```````
 Penulisan format percabangan di atas memiliki syarat-syarat berikut:
 1. Kondisi berupa ekspresi boolean.
-2. Penulisan kondisi diakhiri dengan tanda colon ':'.
+2. Penulisan kondisi diakhiri dengan tanda colon `:`.
 3. Statement-statement yang akan dieksekusi oleh suatu kondisi harus diberi indentasi.
 
 ## Percabangan 'If'
