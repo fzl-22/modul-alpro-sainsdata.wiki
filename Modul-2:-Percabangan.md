@@ -140,3 +140,17 @@ print("Program telah selesai dijalankan")
 ````````
 
 Cara kerja percabangan bersarang (_nested conditional_) tetap sama dengan semua jenis percabangan yang telah dijelaskan sebelumnya. Perbedaannya hanya terletak pada tempatnya yang berada di dalam percabangan lain.
+
+# Soal Pemanasan 
+
+Bagus akan segera mengikuti UAS mata kuliah Algoritma Pemograman, tapi dia sedang sakit dan khawatir tidak akan memperoleh hasil Ujian yang memuaskan. Pembobotan nilai pada UAS diatur sebagai berikut :
+
+1. UTS memiliki bobot 35%
+2. UAS memiliki bobot 35%
+3. Tugas Harian memiliki bobot 10%
+4. Tugas Besar memiliki bobot 20%
+
+Sebagai mahasiswa ambis Bagus ingin mendapat nilai indeks A pada matakuliah ini, Jika ia sudah mengetahui aspek penilaian mata kuliah ini. bantulah Bagus agar mendapat nilai A dan tentukanlah berapa nilai UAS minimal yang ia perlukan untuk mendapatkan indeks nilai A dengan pembulatan dalam 2 desimal!
+
+_Keterangan_
+Jangan sampai input melebihi dari angka 100 karena secara logika nilai UAS tidak ada yang melebihi angka 100
