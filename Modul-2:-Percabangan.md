@@ -34,8 +34,8 @@ Penulisan format percabangan di atas memiliki syarat-syarat berikut:
 2. Penulisan kondisi diakhiri dengan tanda colon `:`.
 3. Statement-statement yang akan dieksekusi oleh suatu kondisi harus diberi indentasi.
 
-## Percabangan 'If'
+## Percabangan 'If' (_Single Alternative Selection_)
 
-## Percabangan 'If-Else'
+## Percabangan 'If-Else' (_Double Alternative Selection_)
 
-## Percabangan 'If-Elif-Else'
+## Percabangan 'If-Elif-Else' (_Multiple Alternative Selection_)
