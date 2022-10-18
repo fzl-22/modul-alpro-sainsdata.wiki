@@ -12,6 +12,7 @@ Jika (nilai siswa lebih dari 70 dan kurang dari atau sama dengan 80), maka [sisw
 Selain itu, [siswa tidak lulus].
 
 ````````
+Kata-kata di dalam tanda kurung (...) menandakan kondisi yang harus dipenuhi untuk agar perintah dalam tanda kurung siku [...] dapat dieksekusi.
 # Percabangan 'If'
 
 # Percabangan 'If-Else'
