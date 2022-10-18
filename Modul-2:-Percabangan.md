@@ -110,3 +110,31 @@ Dari program di atas, dapat disimpulkan bahwa cara kerja percabangan 'If-Elif-El
 * Jika kondisi pada `if` bernilai `False`, maka **kondisi dalam `elif` akan diperiksa**.
 * Jika kondisi dalam `elif` bernilai `True`, maka perintah di dalamnya akan dieksekusi. Apabila bernilai `False`, maka _sequence_ selanjutnya akan dijalankan (apabila sequence selanjutnya adalah `elif` juga, maka ulangi langkah yang sama untuk `elif` tersebut).
 * Apabila statement `else` ditambahkan di akhir, maka perintah di dalamnya akan dieksekusi ketika semua kondisi di dalam `if` dan `elif` sudah diperiksa dan semuanya bernilai `False`.
+
+## Percabangan Bersarang (_Nested Conditional_)
+
+Percabangan bersarang (_nested conditional_) adalah kasus ketika ada percabangan di dalam suatu percabangan. Kasus ini akan terjadi apabila terdapat percabangan lain di dalam perintah dari suatu percabangan. Agar lebih jelas, perhatikan kode program di bawah ini:
+
+````````python
+nilai = int(input("Masukkan Nilai Mahasiswa: "))
+
+if nilai > 80 and nilai <= 100:
+    print("Predikat A")
+    if nilai == 100:
+        print("Selamat! Mahasiswa mendapatkan nilai sempurna!")
+    elif nilai == 99:
+        print("Selamat! Nilai mahasiswa nyaris sempurna!")
+    else:
+        print("Selamat!")
+elif nilai > 70 and nilai <= 80:
+    print("Predikat B")
+elif nilai > 60 and nilai <= 70:
+    print("Predikat C")
+elif nilai > 50 and nilai <= 60:
+    print("Predikat D")
+elif nilai >= 0 and nilai <= 50:
+    print("Predikat E")
+else:
+    print("Nilai tidak valid")
+print("Program telah selesai dijalankan")
+````````
