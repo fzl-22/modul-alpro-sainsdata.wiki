@@ -150,7 +150,7 @@ Bagus akan segera mengikuti UAS mata kuliah Algoritma Pemograman, tapi dia sedan
 3. Tugas Harian memiliki bobot 10%
 4. Tugas Besar memiliki bobot 20%
 
-Sebagai mahasiswa ambis Bagus ingin mendapat nilai indeks A pada matakuliah ini, Jika ia sudah mengetahui aspek penilaian mata kuliah ini. bantulah Bagus agar mendapat nilai A dan tentukanlah berapa nilai UAS minimal yang ia perlukan untuk mendapatkan indeks nilai A dengan pembulatan dalam 2 desimal!
+Sebagai mahasiswa ambis Bagus ingin mendapat nilai indeks A pada matakuliah ini, Jika ia sudah mengetahui aspek penilaian mata kuliah ini. Jika minimal yang dibutuhkan untuk mencapai indeks *A adalah 75*. bantulah Bagus agar mendapat nilai A dan tentukanlah berapa nilai UAS minimal yang ia perlukan untuk mendapatkan indeks nilai A dengan pembulatan dalam 2 desimal!
 
 _Keterangan_
 Jangan sampai input melebihi dari angka 100 karena secara logika nilai UAS tidak ada yang melebihi angka 100
