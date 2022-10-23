@@ -1,10 +1,9 @@
 # Daftar Isi
 * Definisi Percabangan
-* Percabangan dalam Bahasa C
+* Percabangan dalam Bahasa Python
   - Percabangan 'If'
   - Percabangan 'If-Else'
-  - Percabangan 'If-Else If-Else'
-  - Percabangan 'Switch-Case'
+  - Percabangan 'If-Elif-Else'
   - Percabangan Bersarang (_Nested Conditional_)
 
 # Definisi Percabangan
