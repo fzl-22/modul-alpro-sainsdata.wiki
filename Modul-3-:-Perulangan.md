@@ -1,3 +1,14 @@
 # Daftar Isi
 
-Perulangan merupakan salah satu _control flow_, selain percabangan, yaitu cara untuk mengatur jalannya perintah serta pemanggilan fungsi pada program.
+* Definisi Perulangan
+* Perulangan 'for'
+* Perulangan 'while'
+* Perulangan Bersarang (_Nested Loop_)
+
+# Definisi Perulangan
+
+# Perulangan 'for'
+
+# Perulangan 'while'
+
+# Perulangan Bersarang (_Nested Loop_)
