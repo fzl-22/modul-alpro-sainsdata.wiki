@@ -7,3 +7,11 @@
 * Input dan Output
 * Operator dalam Python
 * Soal Pemanasan 
+
+## Modul 2. Percabangan
+* Definisi Percabangan
+* Percabangan dalam Bahasa Python
+  - Percabangan 'If'
+  - Percabangan 'If-Else'
+  - Percabangan 'If-Elif-Else'
+  - Percabangan Bersarang (_Nested Conditional_)
