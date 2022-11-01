@@ -24,8 +24,8 @@ Perbedaannya adalah perulangan for biasanya digunakan untuk mengulangi kode yang
 ### Bentuk umum statement for : 
 
 ```python
-for sequence_expression:
-    command_exopression
+for <iterator> in <sequence_expression>:
+    <command_expression>
 ```
 
 ***Contoh Penggunaan Statement For***
