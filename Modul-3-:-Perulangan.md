@@ -260,6 +260,13 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 ![image](https://user-images.githubusercontent.com/87255839/199246809-2ac9393c-6df6-466e-9eef-343d5f466ad5.png)
 
+# Soal Pemanasan 
+
+Buatlah program perulangan yang bisa menghasilkan output deret fibonnaci seperti contoh dibawah : 
+
+![image](https://user-images.githubusercontent.com/87255839/199365149-36dfabb0-287d-42c4-b6aa-1f8633bf07ee.png)
+
+
 
 
 
