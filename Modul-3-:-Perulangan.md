@@ -264,7 +264,7 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 Buatlah program perulangan yang bisa menghasilkan output deret fibonnaci seperti contoh dibawah : 
 
-![image](https://user-images.githubusercontent.com/87255839/199365149-36dfabb0-287d-42c4-b6aa-1f8633bf07ee.png)
+![image](https://user-images.githubusercontent.com/87255839/199365505-91471d1a-8992-461e-a2a0-3a13f5d75e0a.png)
 
 
 
