@@ -270,10 +270,11 @@ Buatlah program perulangan yang bisa menghasilkan output deret fibonnaci seperti
 
 Anya merupakan anak yang dapat membaca pikiran orang lain dan memiliki rasa penasaran tinggi. Suatu hari, Anya menemukan koper ayahnya yang seorang mata-mata dan berhasil membobol passwordnya (karena Anya bisa membaca pikiran). Di dalam koper tersebut, terdapat sebuah kertas yang berisi **pesan rahasia** berupa satu kalimat (acak, terdiri dari huruf kecil, dan boleh terdapat spasi) sepanjang 50 karakter. Pesan rahasia tersebut tersimpan di dalam kalimat dengan aturan sebagai berikut:
 
-1. Urutan huruf pada pesan rahasia masih tetap.
-2. Posisi setiap huruf tidak selalu bersebelahan.
+1. Pesan rahasia dibaca dari kiri kalimat acak
+2. Urutan huruf pada pesan rahasia masih tetap (sesuai urutan pesan aslinya).
+2. Posisi setiap huruf pada pesan rahasia tidak selalu bersebelahan.
 
-Contoh: Terdapat kalimat acak "akfsadmftu akklce5aqnfftgsjiankrkla", di dalam kalimat tersebut terdapat pesan rahasia "kamu cantik". Buktinya adalah "a**k**fs**a**d**m**ft**u** akkl**c**e5**a**q**n**ff**t**gsj**i**an**k**rkla"
+Contoh: Terdapat kalimat acak "akfsadmftu akklce5aqnfftgsjiankrk laart", di dalam kalimat tersebut terdapat pesan rahasia "kamu cantik". Buktinya adalah "a__k__fs__a__d__m__ft__u__ akkl__c__e5__a__q__n__ff__t__gsj__i__an__k__rk laart"
 
 
 
