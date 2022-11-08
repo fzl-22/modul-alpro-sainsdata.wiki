@@ -286,22 +286,22 @@ Karena Anya hanya bisa membaca kalimat "kamu wibu", tentukan apakah terdapat kal
 
 _Catatan: Gunakan statement break atau continue untuk melakukan optimasi pada program_
 
-### Input Format 1
+### Input Sample 1
 ``````
 ajduenai ksldk jfhsgeha flkahe
 ``````
 
-### Output Format 1
+### Output Sample 1
 ``````
 Males ah pengen kacang
 ``````
 
-### Input Format 2
+### Input Sample 2
 ``````
 skradhm auhjl hwja jihbau dhn
 ``````
 
-### Output Format 2
+### Output Sample 2
 ``````
 Yee ada pesan rahasianya!
 ``````
