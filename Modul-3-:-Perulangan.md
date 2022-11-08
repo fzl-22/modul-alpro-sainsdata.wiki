@@ -260,11 +260,20 @@ pada code diatas akan menghasilkan output seperti berikut :
 
 ![image](https://user-images.githubusercontent.com/87255839/199246809-2ac9393c-6df6-466e-9eef-343d5f466ad5.png)
 
-# Soal Pemanasan 
+# Soal Pemanasan (Week 1)
 
 Buatlah program perulangan yang bisa menghasilkan output deret fibonnaci seperti contoh dibawah : 
 
 ![image](https://user-images.githubusercontent.com/87255839/199365505-91471d1a-8992-461e-a2a0-3a13f5d75e0a.png)
+
+# Soal Pemanasan (Week 2)
+
+Anya merupakan anak yang dapat membaca pikiran orang lain dan memiliki rasa penasaran tinggi. Suatu hari, Anya menemukan koper ayahnya yang seorang mata-mata dan berhasil membobol passwordnya (karena Anya bisa membaca pikiran). Di dalam koper tersebut, terdapat sebuah kertas yang berisi **pesan rahasia** berupa satu kalimat (acak, terdiri dari huruf kecil, dan boleh terdapat spasi) sepanjang 50 karakter. Pesan rahasia tersebut tersimpan di dalam kalimat dengan aturan sebagai berikut:
+
+1. Urutan huruf pada pesan rahasia masih tetap.
+2. Posisi setiap huruf tidak selalu bersebelahan.
+
+Contoh: Terdapat kalimat acak "akfsadmftu akklce5aqnfftgsjiankrkla", di dalam kalimat tersebut terdapat pesan rahasia "kamu cantik". Buktinya adalah "a**k**fs**a**d**m**ft**u** akkl**c**e5**a**q**n**ff**t**gsj**i**an**k**rkla"
 
 
 
