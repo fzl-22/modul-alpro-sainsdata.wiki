@@ -274,7 +274,7 @@ Anya merupakan anak yang dapat membaca pikiran orang lain dan memiliki rasa pena
 2. Urutan huruf pada pesan rahasia masih tetap (sesuai urutan pesan aslinya).
 2. Posisi setiap huruf pada pesan rahasia tidak selalu bersebelahan.
 
-Contoh: Terdapat kalimat acak "akfsadmftu akklce5aqnfftgsjiankrk laart", di dalam kalimat tersebut terdapat pesan rahasia "kamu cantik". Buktinya adalah "a__k__fs__a__d__m__ft__u__ akkl__c__e5__a__q__n__ff__t__gsj__i__an__k__rk laart"
+Contoh: Terdapat kalimat acak "akfsadmftu akklce5aqnfftgsjiankrk laart", di dalam kalimat tersebut terdapat pesan rahasia "kamu cantik". Buktinya adalah "a**k**fs**a**d**m**ft**u** akkl**c**e5**a**q**n**ff**t**gsj**i**an**k**rk laart"
 
 
 
