@@ -7,6 +7,8 @@
   - Fungsi dengan Parameter dan Tanpa Parameter
   - Fungsi dengan Parameter Wajib dan/atau Opsional
 * Fungsi Rekursif
+  - Konsep Rekursi: Recursive Case dan Base Case
+  - Studi Kasus Fungsi Perpangkatan
 * Latihan Soal
 
 # 1. Pengenalan Fungsi dalam Pemrograman
