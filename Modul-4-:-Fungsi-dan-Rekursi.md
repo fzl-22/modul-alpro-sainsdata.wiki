@@ -187,7 +187,7 @@ power(a, n)=
 \end{cases}
 $$
 
-<script type="math/tex"> <![CDATA[ p \not\in [L, U] \implies \begin{cases} p \gt U & \textbf{overflow}\\ p \le L & \textbf{underflow} \end{cases} %]]></script>
+<script type="math/tex"> p \not\in [L, U] \implies \begin{cases} p \gt U & \textbf{overflow}\\ p \le L & \textbf{underflow} \end{cases} ></script>
 
 Hal tersebut bisa kita buktikan dengan observasi sederhana seperti berikut:
 $$power(5,4)=5\times 5^3=5\times 5\times 5^2=5\times 5\times 5\times 5^1=5\times 5\times 5\times 5\times 5^0=5\times 5\times 5\times 5\times 1$$
