@@ -15,7 +15,7 @@
 
 Dalam pemrograman, istilah fungsi (*function*) adalah sebuah barisan kode program yang dapat digunakan berulang-kali dengan cara memanggilnya. Fungsi **biasanya membutuhkan input** (tapi tidak selalu), **melakukan suatu proses**, kemudian **mengembalikan (*return*) atau menampilkan hasil prosesnya**. Maka dari itu, fungsi juga biasanya disebut *sub-program* atau *sub-routine* karena memenuhi definisi dari program, hanya saja fungsi terletak di dalam program utama. Untuk mempelajari garis besar fungsi, perhatikan gambar berikut:
 
-![[https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/blob/master/images/function%20in%20programming.png]]
+[[https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/blob/master/images/function%20in%20programming.png]]
 
 Karena hal tersebut, berikut adalah setidaknya 3 keuntungan dalam menggunakan fungsi:
 1. Dapat memecah-mecah program yang kompleks, dimana setiap langkah-langkahnya dapat didefinisikan fungsinya sendiri-sendiri.
@@ -155,7 +155,7 @@ Fungsi rekursif adalah fungsi yang memanggil dirinya sendiri. Masih bingung? Mar
 
 Perhatikan gambar boneka lucu di bawah ini:
 
-![[https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/blob/master/images/russian%20dolls%20cropped%20for%20RR10.jpg]]
+[[https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/blob/master/images/russian%20dolls%20cropped%20for%20RR10.jpg]]
 
 Gambar di atas adalah gambar boneka Matryoshka dari Russia. Apabila boneka di paling kiri (boneka paling besar) dibuka, maka akan muncul boneka lain yang bentuknya sama namun berbeda ukuran, yaitu boneka kedua dari kiri. Jika boneka kedua dari kiri dibuka, maka akan muncul boneka ketiga dari kiri. Proses ini dapat berjalan hingga muncul boneka terakhir, yaitu boneka terkecil yang sudah tidak memiliki 'anak' lagi.
 
@@ -180,7 +180,7 @@ END FUNCTION
 
 Sebagai contoh, kita akan membuat fungsi rekursif untuk menghitung pangkat dari suatu bilangan bulat. Definisikan fungsi $power(a, n)$ adalah perpangkatan bilangan $a$ terhadap $n$. Atau dengan definisi lain, dinyatakan bahwa $power(a, n)$ adalah perkalian berulang bilangan $a$ sebanyak $n$-kali. Sehingga, dapat dituliskan sebagai berikut:
 
-![[https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/blob/master/images/power%20function%20equation.png]]
+[[https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/blob/master/images/power%20function%20equation.png]]
 
 Hal tersebut bisa kita buktikan dengan observasi sederhana seperti berikut:
 $$power(5,4)=5\times 5^3=5\times 5\times 5^2=5\times 5\times 5\times 5^1=5\times 5\times 5\times 5\times 5^0=5\times 5\times 5\times 5\times 1$$
