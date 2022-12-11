@@ -16,7 +16,7 @@
   - Percabangan 'If-Elif-Else'
   - Percabangan Bersarang (_Nested Conditional_)
 
-## Modul 3. Percabangan
+## Modul 3. Perulangan
 * Definisi Perulangan 
 * Statement For 
 * Statement While
