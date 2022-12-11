@@ -2,12 +2,11 @@
 
 * Pengenalan Fungsi dalam Pemrograman
 * Fungsi dalam Bahasa Python
-	- Fungsi dengan Pengembalian Nilai
-	- Fungsi tanpa Pengembalian Nilai
-	- Fungsi dengan Parameter dan Tanpa Parameter
-	- Fungsi dengan Parameter Wajib dan/atau Opsional
+  - Fungsi dengan Pengembalian Nilai
+  - Fungsi tanpa Pengembalian Nilai
+  - Fungsi dengan Parameter dan Tanpa Parameter
+  - Fungsi dengan Parameter Wajib dan/atau Opsional
 * Fungsi Rekursif
-
 * Latihan Soal
 
 # 1. Pengenalan Fungsi dalam Pemrograman
