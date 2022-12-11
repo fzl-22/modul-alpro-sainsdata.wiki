@@ -179,16 +179,8 @@ END FUNCTION
 ### 3.2 Studi Kasus Fungsi Perpangkatan
 
 Sebagai contoh, kita akan membuat fungsi rekursif untuk menghitung pangkat dari suatu bilangan bulat. Definisikan fungsi $power(a, n)$ adalah perpangkatan bilangan $a$ terhadap $n$. Atau dengan definisi lain, dinyatakan bahwa $power(a, n)$ adalah perkalian berulang bilangan $a$ sebanyak $n$-kali. Sehingga, dapat dituliskan sebagai berikut:
-$$
-power(a, n)=
-\begin{cases}
-	a\times power(a, n-1), & \text{jika}\ n>0\\
-	1, & \text{jika}\ n=0
-\end{cases}
-$$
 
-<script type="math/tex"> $$p \not\in [L, U] \implies \begin{cases} p \gt U & \textbf{overflow}\\ p \le L & \textbf{underflow} \end{cases}$$ ></script>
-
+![[https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/blob/master/images/power%20function%20equation.png]]
 
 Hal tersebut bisa kita buktikan dengan observasi sederhana seperti berikut:
 $$power(5,4)=5\times 5^3=5\times 5\times 5^2=5\times 5\times 5\times 5^1=5\times 5\times 5\times 5\times 5^0=5\times 5\times 5\times 5\times 1$$
