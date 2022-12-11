@@ -15,7 +15,7 @@
 
 Dalam pemrograman, istilah fungsi (*function*) adalah sebuah barisan kode program yang dapat digunakan berulang-kali dengan cara memanggilnya. Fungsi **biasanya membutuhkan input** (tapi tidak selalu), **melakukan suatu proses**, kemudian **mengembalikan (*return*) atau menampilkan hasil prosesnya**. Maka dari itu, fungsi juga biasanya disebut *sub-program* atau *sub-routine* karena memenuhi definisi dari program, hanya saja fungsi terletak di dalam program utama. Untuk mempelajari garis besar fungsi, perhatikan gambar berikut:
 
-![[Pasted image 20221210221352.png]]
+![[[Pasted image 20221210221352.png](https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/blob/master/images/function%20in%20programming.png)]]
 
 Karena hal tersebut, berikut adalah setidaknya 3 keuntungan dalam menggunakan fungsi:
 1. Dapat memecah-mecah program yang kompleks, dimana setiap langkah-langkahnya dapat didefinisikan fungsinya sendiri-sendiri.
