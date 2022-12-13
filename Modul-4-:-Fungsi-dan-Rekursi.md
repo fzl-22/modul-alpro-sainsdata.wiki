@@ -13,7 +13,7 @@
 
 # 1. Pengenalan Fungsi dalam Pemrograman
 
-Sebelum masuk ke materi, kami berharap respon kalian terhadap form evaluasi di URL berikut: https://forms.gle/o8WXEzPvPXX3xoK28
+**Sebelum masuk ke materi, kami berharap respon kalian terhadap form evaluasi di URL berikut: https://forms.gle/o8WXEzPvPXX3xoK28.**
 
 Dalam pemrograman, istilah fungsi (*function*) adalah sebuah barisan kode program yang dapat digunakan berulang-kali dengan cara memanggilnya. Fungsi **biasanya membutuhkan input** (tapi tidak selalu), **melakukan suatu proses**, kemudian **mengembalikan (*return*) atau menampilkan hasil prosesnya**. Maka dari itu, fungsi juga biasanya disebut *sub-program* atau *sub-routine* karena memenuhi definisi dari program, hanya saja fungsi terletak di dalam program utama. Untuk mempelajari garis besar fungsi, perhatikan gambar berikut:
 
