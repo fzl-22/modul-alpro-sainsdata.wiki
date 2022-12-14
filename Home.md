@@ -22,3 +22,14 @@
 * Statement While
 * Nested Loop 
 * Break & Continue
+
+## Modul 4. Fungsi dan Rekursi
+* Pengenalan Fungsi dalam Pemrograman
+* Fungsi dalam Bahasa Python
+  - Fungsi dengan Pengembalian Nilai
+  - Fungsi tanpa Pengembalian Nilai
+  - Fungsi dengan Parameter dan Tanpa Parameter
+  - Fungsi dengan Parameter Wajib dan/atau Opsional
+* Fungsi Rekursif
+  - Konsep Rekursi: Recursive Case dan Base Case
+  - Studi Kasus Fungsi Perpangkatan
