@@ -204,6 +204,8 @@ print(f"Hasil dari 5 dipangkatkan 4 adalah {power(5, 4)}")
 
 # Latihan Soal
 
+## Problem 1
+
 Dari bilangan 0 – 100, buatlah fungsi untuk menampilkan bilangan kelipatan $n_1$ yang tidak habis dibagi $n_2$ tetapi habis dibagi $n_3$. Tampilkan juga banyak bilangan yang muncul.
 
 Catatan: $n_1$, $n_2$, dan $n_3$ merupakan input dari user.
@@ -239,3 +241,7 @@ Terdapat dua baris output. Baris pertama berisi bilangan-bilangan yang memenuhi 
 35 70
 2
 ```
+
+## Problem 2
+
+Buatlah sebuah fungsi `multiply(x, n)` yang mengembalikan nilai hasil dari `x` dikalikan dengan `n` dengan menggunakan rekursi, dengan `x` dan `n` adalah bilangan non-negatif. 
