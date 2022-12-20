@@ -141,5 +141,6 @@ print(math.floor(3.5))
 print(round(5.1234,2))
 ``````
 
-# Soal
+# Latihan Soal
+Selesaikan soal pada link berikut: (Lala)[https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/blob/master/Praktikum%201/Sains_Data_Post_Test_Praktikum_1.pdf]
 
