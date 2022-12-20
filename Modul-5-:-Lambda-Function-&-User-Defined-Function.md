@@ -140,3 +140,27 @@ print(math.ceil(3.5))
 print(math.floor(3.5))
 print(round(5.1234,2))
 ``````
+
+# Soal
+1. Buat program untuk mencari jumlah dari huruf yang terdapat di dalam sebuah kalimat.
+   Input :
+   ``````
+   halo apakabar kalian semua
+   `````` 
+   Output : 
+   ``````
+   a sejumlah 8
+   b sejumlah 1
+   e sejumlah 1
+   h sejumlah 1
+   i sejumlah 1
+   k sejumlah 2
+   l sejumlah 2
+   m sejumlah 1
+   n sejumlah 1
+   o sejumlah 1
+   p sejumlah 1
+   r sejumlah 1
+   s sejumlah 1
+   u sejumlah 1
+   ``````
