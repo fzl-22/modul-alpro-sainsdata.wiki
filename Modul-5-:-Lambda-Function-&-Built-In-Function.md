@@ -142,23 +142,4 @@ print(round(5.1234,2))
 ``````
 
 # Soal
-1. Buat program untuk mencari jumlah dari huruf yang terdapat di dalam sebuah kalimat (kalimat dapat terdiri dari huruf kapital, non-kapital, dan spasi) dengan input kalimat berasal dari user.
-   Input :
-   ``````
-   Halo Dek Kuliah Apa Kerja
-   `````` 
-   Output : 
-   ``````
-   Huruf a sejumlah 5 buah
-   Huruf d sejumlah 1 buah
-   Huruf e sejumlah 2 buah
-   Huruf h sejumlah 2 buah
-   Huruf i sejumlah 1 buah
-   Huruf j sejumlah 1 buah
-   Huruf k sejumlah 3 buah
-   Huruf l sejumlah 2 buah
-   Huruf o sejumlah 1 buah
-   Huruf p sejumlah 1 buah
-   Huruf r sejumlah 1 buah
-   Huruf u sejumlah 1 buah
-   ``````
+
