@@ -67,7 +67,7 @@ Syntax `elif` tidak di-support dalam fungsi lambda, namun kita bisa mengakalinya
 var = lambda parameter : ekspresi_1 if kondisi_2 else (ekspresi_2 if kondisi_2 else ekspresi_3)
 `````
 
-Seperti pada contoh pengembangan kelulusan mahasiswa di bawah ini:
+Karena syntax `elif` tidak ada, kita bisa mengakalinya dengan menggunakan syntax `else`. Pada saat masuk ke kondisi `else`, masukkan kondisi `if` untuk menggantikan kegunaan dari `elif`. Perhatikan contoh pengembangan kelulusan mahasiswa di bawah ini:
 
 `````Python
 lulusOrNot = lambda nilai : print("A") if nilai <= 100 and nilai > 80 else (print("B") if nilai <= 80 and nilai > 60 else print("C"))
