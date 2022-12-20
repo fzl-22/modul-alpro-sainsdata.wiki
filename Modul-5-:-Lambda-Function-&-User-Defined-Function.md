@@ -104,6 +104,19 @@ Fungsi dalam string seing digunakan untuk melakukan manipulasi string. Terdapat 
 |istittle()| Memeriksa apakah string diawali dengan huruf kapital|
 |find()| Mencari letak dari sebuah string di dalam string|
 
+``````Python
+Kalimat = "Hi Mahasiswa Data Science yang Berbahagia"
+print(Kalimat.upper())
+print(Kalimat.lower())
+print(Kalimat.isuper())
+print(Kalimat.islower())
+print(Kalimat.isalpha())
+print(Kalimat.isalnum())
+print(Kalimat.isdecimal())
+print(Kalimat.istittle())
+print(Kalimat.find("Mahasiswa"))
+``````
+
 ## 2.2 Numeric Function
 Selain fungsi untuk melakukan manipulasi string, pada python juga disediakan fungsi yang digunakan untuk operasi-operasi matematika. Fungsi-fungsi ini dihimpun dalam sebuah library dengan nama `Math` sehingga perlu dilakukan `import library math` terlebih dahulu. Berikut merupakan beberapa fungsi dari numeric function : 
 |Fungsi|Kegunaan|
@@ -115,3 +128,15 @@ Selain fungsi untuk melakukan manipulasi string, pada python juga disediakan fun
 |ceil|Mencari pembulatan ke atas dari sebuah float|
 |floor|Mencari pembulatan ke bawah dari sebuah float|
 |round|Mencari pembulatan dari sebuah floar|
+
+``````Python
+import Math
+
+print(max(5,4,3))
+print(min(5,4,3))
+print(math.sqrt(4)
+print(math.pow(2,2))
+print(math.ceil(3.5))
+print(math.floor(3.5))
+print(round(5.1234,2))
+``````
