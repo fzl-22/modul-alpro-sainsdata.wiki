@@ -33,3 +33,12 @@
 * Fungsi Rekursif
   - Konsep Rekursi: Recursive Case dan Base Case
   - Studi Kasus Fungsi Perpangkatan
+
+## Modul 5 : Lambda Function dan Built-In Function
+
+* Fungsi Lambda
+  - Pengenalan Fungsi Lambda
+  - Percabangan dalam Fungsi Lambda
+* Built-In Function
+  - String Function
+  - Numeric Function
