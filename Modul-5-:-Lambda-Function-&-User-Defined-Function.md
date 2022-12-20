@@ -85,4 +85,4 @@ nilaiFaisal = 1
 lulusOrNot(nilaiFaisal)
 `````
 
-Bagaimana dengan *nested loop*? YNTKTS, mending pake fungsi biasa :). Karena sejatinya *lambda* function digunakan untuk memanfaatkan '*simplicity*'-nya. Apabila proses yang ingin kita lakukan '*tidak simple*', maka lebih baik gunakan fungsi biasa daripada fungsi *lambda*.
+Bagaimana dengan *nested conditional*? YNTKTS, mending pake fungsi biasa :). Karena sejatinya *lambda* function digunakan untuk memanfaatkan '*simplicity*'-nya. Apabila proses yang ingin kita lakukan '*tidak simple*', maka lebih baik gunakan fungsi biasa daripada fungsi *lambda*.
