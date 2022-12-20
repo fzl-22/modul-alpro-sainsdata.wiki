@@ -8,7 +8,7 @@ Fungsi *lambda* (*lambda function*) merupakan fungsi khusus yang dapat dipanggil
 lambda daftar_parameter_formal : tubuh_fungsi
 `````
 
-Pada format di atas, **daftar_parameter_formal** adalah parameter-parameter yang akan diolah oleh fungsi. Sedangkan, **tubuh_fungsi** adalah ekspresi yang di-return-kan oleh fungsi *lambda* berdasarkan parameter yang di-passing sebelumnya. Sedangkan untuk memanggilnya, bungkus masing-masing fungsi lambda dan parameter aktualnya dengan tanda kurung seperti berikut:
+Pada format di atas, **daftar_parameter_formal** adalah parameter-parameter yang akan diolah oleh fungsi. Sedangkan, **tubuh_fungsi** adalah ekspresi yang di-return-kan oleh fungsi *lambda* berdasarkan parameter yang di-passing sebelumnya. Untuk memanggil fungsi _lambda_, bungkus masing-masing fungsi lambda dan parameter aktualnya dengan tanda kurung seperti berikut:
 
 `````Python
 (lambda x, y : x**y)(2, 3) # jika menggunakan Jupyter Notebook
