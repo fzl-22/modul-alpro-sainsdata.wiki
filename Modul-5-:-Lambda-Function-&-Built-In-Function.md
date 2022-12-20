@@ -134,7 +134,7 @@ import Math
 
 print(max(5,4,3))
 print(min(5,4,3))
-print(math.sqrt(4)
+print(math.sqrt(4))
 print(math.pow(2,2))
 print(math.ceil(3.5))
 print(math.floor(3.5))
