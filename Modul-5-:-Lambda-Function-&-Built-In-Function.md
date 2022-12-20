@@ -1,3 +1,12 @@
+# Daftar Isi
+
+* Fungsi Lambda
+  - Pengenalan Fungsi Lambda
+  - Percabangan dalam Fungsi Lambda
+* Built-In Function
+  - String Function
+  - Numeric Function
+
 # 1. Fungsi Lambda
 
 ## 1.1 Pengenalan Fungsi Lambda
