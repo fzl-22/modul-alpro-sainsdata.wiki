@@ -90,7 +90,7 @@ Bagaimana dengan *nested conditional*? YNTKTS, mending pake fungsi biasa :). Kar
 # 2. Built-in Function
 `Built-in Function` merupakan metode pemograman dengan menggunakan berbagai jenis fungsi yang telah disediakan. Dengan menggunakan `Built-in Function` maka, proses pemograman akan jauh lebih mudah karena programmer hanya perlu memanggil fungsi yang dia perlukan. Fungsi-fungsi di dalam python sangatlah beragam dan pada pertemuan ini, akan dibahas fungsi-fungsi yang sering digunakan dalam manipulasi string dan numerik.
 
-# 2.1 String Function 
+## 2.1 String Function 
 Fungsi dalam string seing digunakan untuk melakukan manipulasi string. Terdapat banyak jenis dari fungsi string yang dapat dilihat pada tabel di bawah ini :
 |Fungsi|Kegunaan|
 |------|--------|
@@ -104,7 +104,7 @@ Fungsi dalam string seing digunakan untuk melakukan manipulasi string. Terdapat 
 |istittle()| Memeriksa apakah string diawali dengan huruf kapital|
 |find()| Mencari letak dari sebuah string di dalam string|
 
-# 2.2 Numeric Function
+## 2.2 Numeric Function
 Selain fungsi untuk melakukan manipulasi string, pada python juga disediakan fungsi yang digunakan untuk operasi-operasi matematika. Fungsi-fungsi ini dihimpun dalam sebuah library dengan nama `Math` sehingga perlu dilakukan `import library math` terlebih dahulu. Berikut merupakan beberapa fungsi dari numeric function : 
 |Fungsi|Kegunaan|
 |------|--------|
