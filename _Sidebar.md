@@ -3,3 +3,4 @@
 * [Modul 2 : Percabangan](https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/wiki/Modul-2:-Percabangan)
 * [Modul 3 : Perulangan](https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/wiki/Modul-3-:-Perulangan)
 * [Modul 4 : Fungsi dan Rekursi](https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/wiki/Modul-4-:-Fungsi-dan-Rekursi)
+* [Modul 6 : Lambda Function dan Built-In Function](https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/wiki/Modul-5-:-Lambda-Function-&-Built-In-Function)
