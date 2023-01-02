@@ -170,4 +170,37 @@ Hal yang menarik adalah bahwa walaupun namanya `np.empty`, tetapi arraynya tidak
 
 [[https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/blob/master/images/np.empty.png]]
 
-Maksud dari `empty` bukanlah array yang benar-benar kosong tanpa nilai, karena isinya akan otomatis terisi dengan data sampah di memory.  `empty` yang dimaksud adalah 'kosong' dari nilai hasil inisialisasi dari user. Cara deklarasi menggunakan `np.empty` adalah 'good practice' karena lebih cepat dari `np.zeros` dan `np.ones`. 
+Maksud dari `empty` bukanlah array yang benar-benar kosong tanpa nilai, karena isinya akan otomatis terisi dengan data sampah di memory.  `empty` yang dimaksud adalah 'kosong' dari nilai hasil inisialisasi dari user. Cara deklarasi menggunakan `np.empty` adalah 'good practice' karena lebih cepat dari `np.zeros` dan `np.ones`.
+
+## 2.2 Method dan Fungsi pada NumPy
+
+Keunggulan dari NumPy adalah memiliki banyak atribut dan method sendiri (bukan Built-In Python) yang lebih cepat komputasinya dan siap digunakan. Berikut adalah beberapa contohnya:
+
+`````Python
+arr1 = np.array([10, 21, 19, 23, 46, 80, -1, 0, 13])
+arr2 = np.array([1, 30, 8, 7, 9, 12, 77, -92, 11])
+
+# Atribut
+arr1.ndim # Untuk mengetahui N dimensi dari array
+arr1.shape # Untuk mengetahui ukuran array
+arr1.size # Untuk mengetahui banyaknya data dalam array
+arr1.dtype # Untuk mengetahui tipe data elemen array
+
+# Method
+arr1.min() # Mencari nilai minimum dari elemen-elemen pada array
+arr1.max() # Mencari nilai maximum dari alemen-elemen pada array
+arr1.mean() # Mencari rata-rata dari elemen-elemen pada array
+arr1.std() # Mencari standar deviasi dari elemen-elemen pada array
+arr1.var() # Mencari varian dari elemen-elemen pada array
+
+# Fungsi (secara element-wise)
+result = np.add(arr1, arr2) # array baru dari hasil penjumlahan setiap elemen yang berkorespondensi dari beberapa array
+result = np.substract(arr1, arr2) # array baru dari hasil pegurangan setiap elemen yang berkorespondensi dari beberapa array
+result = np.multiply(arr1, arr2) # array baru dari hasil perkalian setiap elemen yang berkorespondensi dari beberapa array
+result = np.divide(arr1, arr2) # array baru dari hasil pembagian setiap elemen yang berkorespondensi dari beberapa array
+result = np.mod(arr1, arr2) # array baru dari hasil modulo setiap elemen yang berkorespondensi dari beberapa array
+`````
+
+## 2.3 Cara Mengakses Elemen pada Array
+
+Data pada `array` dapat diakses dengan cara yang sama sebagaimana halnya `list`.
