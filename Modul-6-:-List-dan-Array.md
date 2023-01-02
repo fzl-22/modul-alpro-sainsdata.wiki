@@ -168,6 +168,6 @@ print(arrEmpty2) # Apakah arraynya memiliki isi?
 
 Hal yang menarik adalah bahwa walaupun namanya `np.empty`, tetapi arraynya tidaklah kosong, seperti pada output di laptop saya (output di laptop kalian kemungkinan besar berbeda).
 
-![[Screenshot from 2023-01-02 21-43-23 1.png]]
+[[https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/blob/master/images/np.empty.png]]
 
 Maksud dari `empty` bukanlah array yang benar-benar kosong tanpa nilai, karena isinya akan otomatis terisi dengan data sampah di memory.  `empty` yang dimaksud adalah 'kosong' dari nilai hasil inisialisasi dari user. Cara deklarasi menggunakan `np.empty` adalah 'good practice' karena lebih cepat dari `np.zeros` dan `np.ones`. 
