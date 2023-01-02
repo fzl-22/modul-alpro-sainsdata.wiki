@@ -6,7 +6,7 @@ Selain `list`, Python juga memiliki struktur data serupa yaitu `array`. Struktur
 import numpy as np # import modul numpy dengan alias sebagai np
 `````
 
-Apabila modul tidak ada, install terlebih dahulu di Anaconda Prompt atau terminal dengan mengetikkan:
+Apabila modul NumPy tidak ada, install terlebih dahulu di Anaconda Prompt atau terminal dengan mengetikkan:
 
 `````Python
 conda install numpy
