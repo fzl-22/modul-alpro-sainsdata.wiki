@@ -88,11 +88,15 @@ print(arrInt[::-1]) # mengakses mulai dari index 0 hingga akhir dengan lompatan 
 print(arrInt[-2::]) # mengakses mulai dari index 2 dari belakang hingga akhir
 `````
 
-Berdasarkan contoh di atas kita dapat melakukan pengaksesan berdarkan index dan cara menggunakan range yang telah dipelajari sebelumnya. Namun, untuk menghemat penulisan kode program kita dapat melakukan pengaksesan nilai seluruh list dengan menggunakan looping seperti contoh di bawah ini : 
+List juga dapat diakses dengan menggunakan looping melalui setiap elemennya ataupun indeksnya:
 ``````Python
 IniList = ['a', 'b', 'c', 'd', '1', '2', '3']
-for i in IniList:
+
+for i in IniList: # berdasarkan elemen list
     print(i)
+
+for i in range(len(IniList)):
+    print(IniList[i])
 ``````
 Output : 
 ``````
