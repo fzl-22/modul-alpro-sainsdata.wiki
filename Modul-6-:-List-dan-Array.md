@@ -122,6 +122,9 @@ List memiliki banyak fungsi atau method yang dapat digunakan untuk melakukan man
 |------|---------|---------|
 |append|NamaList.append(nilai)|Menambahkan data nilai pada list|
 |len|len(NamaList)|Mencari panjang atau banyak data yang dimiliki list|
+|sum|sum(NamaList)|Menghitung jumlah dari semua elemen dalam list|
+|min|min(NamaList)|Mengembalikan nilai terkecil dalam list|
+|max|max(NamaList)|Mengembalikan nilai terbesar dalam list|
 |insert|NamaList.insert(index,nilai)|Menambahkan nilai di index yang dipilih|
 |remove|NamaList.remove(nilai)|Menghapus nilai tertentu di dalam list|
 |pop|NamaList.pop()|Mengapus data terakhir di list|
@@ -354,5 +357,4 @@ result = np.mod(arr1, arr2) # array baru dari hasil modulo setiap elemen yang be
 ## 2.3 Cara Mengakses Elemen pada Array
 
 Data pada `array` dapat diakses dengan cara yang sama sebagaimana halnya `list`.
-
 -->
