@@ -182,6 +182,9 @@ a-b-c-d-1-2-3
 ['a', 'b', 'c', 'd', '1', '2', '3']
 ``````
 
+# Latihan Soal
+Dengan menggunakan fungsi dan method di atas, buatlah sebuah user-defined function bernama `standard_dev(my_list)` yang dapat mengembalikan nilai standar deviasi dari semua elemen dalam list `my_list` yang memiliki sebanyak $N$ data.
+
 <!--
 
 # 2. Array
