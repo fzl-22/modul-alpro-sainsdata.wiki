@@ -53,7 +53,6 @@ print(IniList[2])
 print(IniList[3])
 print(IniList[4])
 print(IniList[5])
-print(IniList[0:2]) # melakukan pengaksesan berdasarkan range (dari index 0 hingga 2 - 1 atau 1)
 ``````
 Output : 
 ``````
@@ -64,6 +63,31 @@ satu koma lima
 2
 [1, 'satu']
 ``````
+Selain hanya mengakses satu demi satu, kita juga bisa mengakses beberapa elemen sekaligus dengan menggunakan *list slicing*. List slicing adalah fitur dalam Python yg sering digunakan untuk menampilkan data dari list dalam range tertentu. Formatnya adalah sebagai berikut:
+
+`````Python
+arr = [1, 7, 8, 9, 10, 99]
+
+print(arr[<start>:<stop>:<step>]) # akses list mulai dari <start> hingga <stop>, dengan loncatan <step>
+
+# start memiliki nilai default 0
+# stop memiliki nilai default index terakhir list
+# step memiliki nilai default 1
+`````
+
+Dengan format di atas, kita bisa mengakses list seperti di bawah ini:
+
+`````Python
+arrInt = [0, 1, 2, 3, 4, 5, 6, 7, 8, 10]
+
+print(arrInt[::]) # mengakses setiap elemen dalam list
+print(arrInt[::2]) # mengakses mulai dari index 0 hingga akhir dengan lompatan 2 index
+print(arrInt[1:5]) # mengakses setiap elemen dari index 1 hingga index 5
+print(arrInt[2:9:3]) # mengakses mulai dari index 2 hingga index 9 dengan lompatan 3 index
+print(arrInt[::-1]) # mengakses mulai dari index 0 hingga akhir dengan lompatan 1 index dari belakang
+print(arrInt[-2::]) # mengakses mulai dari index 2 dari belakang hingga akhir
+`````
+
 Berdasarkan contoh di atas kita dapat melakukan pengaksesan berdarkan index dan cara menggunakan range yang telah dipelajari sebelumnya. Namun, untuk menghemat penulisan kode program kita dapat melakukan pengaksesan nilai seluruh list dengan menggunakan looping seperti contoh di bawah ini : 
 ``````Python
 IniList = ['a', 'b', 'c', 'd', '1', '2', '3']
