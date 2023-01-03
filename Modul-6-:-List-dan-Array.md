@@ -183,11 +183,7 @@ a-b-c-d-1-2-3
 ``````
 
 # Latihan Soal
-Dengan menggunakan fungsi dan method di atas, buatlah sebuah user-defined function bernama `standard_dev(my_list)` yang dapat mengembalikan nilai standar deviasi dari semua elemen dalam list `my_list` yang memiliki sebanyak $N$ data. Nilai $N$ dan elemen-elemen dalam `my_list` berasal dari input user.
-
-Standar deviasi ($\sigma$ ), dinyatakan dalam
-
-$$\displaystyle\sigma=\sqrt{\frac{\sum_{i=0}^{n-1} (x_i - \mu)}{N}}$$
+Buatlah sebuah program yang selalu dapat menerima input bilangan bulat dari user hingga user menginputkan 0. Setelah setiap input, keluarkan output berupa nilai minimum, nilai maksimum, dan rata-rata dari data-data yang telah diinputkan dari user selama program berjalan. Demo program dapat dilihat di bawah ini:
 
 ### Input Format
 Baris pertama berisi bilangan bulat $N$. Kemudian, dilanjutkan sebanyak $N$ baris yang masing-masing barisnya berisi setiap elemen bilangan bulat dari `my_list`.
