@@ -149,7 +149,7 @@ Output :
 ['a', 2, 'c', 'd', '1', '2', '3']
 ``````
 Dengan begitu data pada index ke - 1 berubah dari 'b' menjadi 2.
-## 1.3 Function in List
+## 1.3 Fungsi dan Method dalam List
 List memiliki banyak fungsi atau method yang dapat digunakan untuk melakukan manipulasi terhadap data di dalam list. Berikut merupakan beberapa fungsi yang dimiliki oleh list
 |Fungsi|Penulisan|Deskripsi|
 |------|---------|---------|
@@ -183,8 +183,13 @@ a-b-c-d-1-2-3
 ``````
 
 # Latihan Soal
-Dengan menggunakan fungsi dan method di atas, buatlah sebuah user-defined function bernama `standard_dev(my_list)` yang dapat mengembalikan nilai standar deviasi dari semua elemen dalam list `my_list` yang memiliki sebanyak $N$ data.
+Dengan menggunakan fungsi dan method di atas, buatlah sebuah user-defined function bernama `standard_dev(my_list)` yang dapat mengembalikan nilai standar deviasi dari semua elemen dalam list `my_list` yang memiliki sebanyak $N$ data. Nilai $N$ dan elemen-elemen dalam `my_list` berasal dari input user.
 
+### Input Format
+Baris pertama berisi bilangan bulat $N$. Kemudian, dilanjutkan sebanyak $N$ baris yang masing-masing barisnya berisi setiap elemen bilangan bulat dari `my_list`.
+
+### Output Format
+Satu baris berisi standar deviasi dari elemen-elemen dalam `my_list`.
 <!--
 
 # 2. Array
