@@ -145,6 +145,9 @@ Output :
 a-b-c-d-1-2-3
 ['a', 'b', 'c', 'd', '1', '2', '3']
 ``````
+
+<!--
+
 # 2. Array
 
 Selain `list`, Python juga memiliki struktur data serupa yaitu `array`. Struktur data ini dapat diakses dengan cara melakukan import modul NumPy:
@@ -351,3 +354,5 @@ result = np.mod(arr1, arr2) # array baru dari hasil modulo setiap elemen yang be
 ## 2.3 Cara Mengakses Elemen pada Array
 
 Data pada `array` dapat diakses dengan cara yang sama sebagaimana halnya `list`.
+
+-->
