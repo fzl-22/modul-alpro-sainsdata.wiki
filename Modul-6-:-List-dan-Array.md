@@ -4,6 +4,8 @@ List merupakan salah satu jenis tipe data yang dimiliki oleh python. Berbeda den
 
 [[https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/blob/master/images/Screenshot%20from%202023-01-03%2021-32-36.png]]
 
+Data dalam list dapat digambarkan seperti di atas. Angka dalam kotak adalah elemen-elemen (atau data) yang disimpan oleh list. Untuk mengakses elemen tertentu dalam list, maka setiap elemen memiliki alamat yang disebut dengan `index` yang dimulai dari 0 (dalam positive index). Apabila terdapat 7 elemen dalam list, maka index akan dimulai dari 0 hingga 6. Misalnya  
+
 ## 1.1 Deklarasi List
 Untuk mendeklarasikan atau membuat sebuah list dapat dilakukan dengan cara berikut : 
 `````Python
