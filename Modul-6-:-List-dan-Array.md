@@ -185,11 +185,8 @@ a-b-c-d-1-2-3
 # Latihan Soal
 Buatlah sebuah program yang selalu dapat menerima input bilangan bulat dari user hingga user menginputkan 0. Setelah setiap input, keluarkan output berupa nilai minimum, nilai maksimum, dan rata-rata dari data-data yang telah diinputkan dari user selama program berjalan. Demo program dapat dilihat di bawah ini:
 
-### Input Format
-Baris pertama berisi bilangan bulat $N$. Kemudian, dilanjutkan sebanyak $N$ baris yang masing-masing barisnya berisi setiap elemen bilangan bulat dari `my_list`.
+[[https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/blob/master/images/Screenshot%20from%202023-01-03%2022-37-27.png]]
 
-### Output Format
-Satu baris berisi standar deviasi dari elemen-elemen dalam `my_list`.
 <!--
 
 # 2. Array
