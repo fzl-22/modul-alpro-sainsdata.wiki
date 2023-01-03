@@ -185,8 +185,9 @@ a-b-c-d-1-2-3
 # Latihan Soal
 Dengan menggunakan fungsi dan method di atas, buatlah sebuah user-defined function bernama `standard_dev(my_list)` yang dapat mengembalikan nilai standar deviasi dari semua elemen dalam list `my_list` yang memiliki sebanyak $N$ data. Nilai $N$ dan elemen-elemen dalam `my_list` berasal dari input user.
 
-Standar deviasi ($\sigma$), dinyatakan dalam
-$\displaystyle\sigma=\sqrt{\frac{\sum_{i=0}^{n-1} (x_i - \mu)}{N}}$
+Standar deviasi ($\sigma$ ), dinyatakan dalam
+
+$$\displaystyle\sigma=\sqrt{\frac{\sum_{i=0}^{n-1} (x_i - \mu)}{N}}$$
 
 ### Input Format
 Baris pertama berisi bilangan bulat $N$. Kemudian, dilanjutkan sebanyak $N$ baris yang masing-masing barisnya berisi setiap elemen bilangan bulat dari `my_list`.
