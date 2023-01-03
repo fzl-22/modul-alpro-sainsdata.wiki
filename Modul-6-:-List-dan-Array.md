@@ -2,7 +2,7 @@
 
 List merupakan salah satu jenis tipe data yang dimiliki oleh python. Berbeda dengan jenis tipe data lainnya, list memungkinkan variabel untuk dapat menampung lebih dari satu data di dalamnya. Selain dapat menampung lebih dari satu data, data-data yang dapat disimpan di dalam variabel list tersebut dapat terdiri dari berbagai jenis tipe data. 
 
-[[https://raw.githubusercontent.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/ahmadfaisal/changes/images/elements-in-python-list-1024x495.webp]]
+[[https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/blob/master/images/Screenshot%20from%202023-01-03%2021-32-36.png]]
 
 ## 1.1 Deklarasi List
 Untuk mendeklarasikan atau membuat sebuah list dapat dilakukan dengan cara berikut : 
