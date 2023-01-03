@@ -95,7 +95,7 @@ IniList = ['a', 'b', 'c', 'd', '1', '2', '3']
 for i in IniList: # berdasarkan elemen list
     print(i)
 
-for i in range(len(IniList)):
+for i in range(len(IniList)): # berdasarkan index
     print(IniList[i])
 ``````
 Output : 
