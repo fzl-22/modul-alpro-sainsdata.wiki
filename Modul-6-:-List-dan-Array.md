@@ -183,11 +183,11 @@ a-b-c-d-1-2-3
 ['a', 'b', 'c', 'd', '1', '2', '3']
 ``````
 
-<!-- # Latihan Soal
+# Latihan Soal
 // Buatlah sebuah program yang selalu dapat menerima input bilangan bulat dari user hingga user menginputkan 0. Setelah setiap input, keluarkan output berupa nilai minimum, nilai maksimum, dan rata-rata dari data-data yang telah diinputkan dari user selama program berjalan. Demo program dapat dilihat di bawah ini:
 
 [[https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/blob/master/images/Screenshot%20from%202023-01-03%2022-37-27.png]]
--->
+
 <!--
 
 # 2. Array
