@@ -9,6 +9,7 @@ Data dalam list dapat digambarkan seperti di atas. Angka dalam kotak adalah elem
 ## 1.1 Deklarasi List
 Untuk mendeklarasikan atau membuat sebuah list dapat dilakukan dengan cara berikut : 
 `````Python
+NamaList1 = [] # List Kosong
 NamaList = [data1,data2,data3]
 ``````
 Dapat dilihat di dalam penulisan di atas untuk membuat sebuah list maka dapat dituliskan seperti penulisan variabel biasa tetapi yang membedakan adalah value pada `assigment operation` diawali dengan tanda `[` dan ditutup dengan tanda `]`. Kemudian, di antara tanda `[]` dapat dituliskan data-data yang ingin disimpan di dalam variabel list tersebut.
