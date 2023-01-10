@@ -38,14 +38,14 @@ arrFloat = np.array([10, 3, 7, 8, 90]) # secara default menjadi int
 arrInt = np.array([1, 4, 3, 20, 11], float) # array dengan tipe data integer
 arrStr = np.array(['Cristiano', 'Mbappe', 'Modric', 'Griezmann'])
 arr2D = np.array([[1, 2, 3],
-				  [4, 5, 6],
-				  [7, 8, 9]])
+		  [4, 5, 6],
+		  [7, 8, 9]])
 arr3D = np.array([[[1, 2, 3],
-				   [4, 5, 6],
-				   [7, 8, 9]],
-				  [[10, 11, 12],
-				   [13, 14, 15],
-				   [16, 17, 18]]], float)
+		   [4, 5, 6],
+		   [7, 8, 9]],
+		  [[10, 11, 12],
+	           [13, 14, 15],
+	           [16, 17, 18]]], float)
 
 print(arrFloat)
 print(arrInt)
