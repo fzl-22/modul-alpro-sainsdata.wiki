@@ -1,4 +1,4 @@
-# 2. Array
+# Array
 
 Selain `list`, Python juga memiliki struktur data serupa yaitu `array`. Struktur data ini dapat diakses dengan cara melakukan import modul NumPy:
 
