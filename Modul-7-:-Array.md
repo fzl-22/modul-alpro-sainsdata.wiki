@@ -276,3 +276,7 @@ Note: Fungsi-fungsi di atas juga berlaku untuk array multidimensi.
 ## 2.3 Cara Mengakses Elemen pada Array
 
 Data pada `array` dapat diakses dengan cara yang sama sebagaimana halnya `list`.
+
+# Latihan Soal
+
+Diberikan sebuah matrix $X$ berukuran $M\times N$, yang berlaku X[i][j] > 0 untuk setiap $0 \leq i < M$ dan $0 < \leq j < N$.   
