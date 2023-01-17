@@ -20,7 +20,7 @@ Kode program di atas akan berjalan lancar apabila kita ambil contoh kasus $N=2$,
 
 Tapi, bagaimana jika kita mencoba kasus $N=2$, $a=-4$, dan $b=4$? Perhatikan output berikut:
 
-![[Screenshot from 2023-01-17 16-16-44.png]]
+[[[Screenshot from 2023-01-17 16-16-44.png](https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/blob/master/images/ZeroDivisionError.png)]]
 
 Pada kasus kedua, terjadi error di tengah berjalannya program (`ZeroDivisionError: division by zero`). Error ini terjadi karena kita 'tidak menyangka' bahwa ada suatu kasus yang tidak terduga (yaitu pembagian oleh 0 -> tidak terdefinisi), yangmana menyebabkan proses interpretasi kode program dihentikan. Kejadian ini dinamakan dengan `Runtime Error`.  Selain error di atas, ada banyak kondisi lain yg menyebabkan error juga, seperti:
 
@@ -46,7 +46,7 @@ for i in range(a, b):
 
 Kode program di atas akan menghasilkan output berikut:
 
-![[Screenshot from 2023-01-17 16-12-27.png]]
+[[https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/blob/master/images/WithException.png]]
 
 Dapat dilihat pada saat $i=0$, tidak terjadi error pada program sehingga dapat berjalan dengan baik hingga akhir. Hal ini karena interpreter akan mencoba perintah di dalam statement `try` terlebih dahulu (yaitu perintah yang berpotensi menghasilkan error). Apabila perintah tersebut benar-benar menghasilkan error, maka perintah di dalam statement `try` akan 'dikecualikan', lalu interpreter akan menjalankan perintah yang ada pada statement `except`.
 
