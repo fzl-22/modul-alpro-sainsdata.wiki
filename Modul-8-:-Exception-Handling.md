@@ -20,7 +20,7 @@ Kode program di atas akan berjalan lancar apabila kita ambil contoh kasus $N=2$,
 
 Tapi, bagaimana jika kita mencoba kasus $N=2$, $a=-4$, dan $b=4$? Perhatikan output berikut:
 
-[[[Screenshot from 2023-01-17 16-16-44.png](https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/blob/master/images/ZeroDivisionError.png)]]
+[[https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/blob/master/images/ZeroDivisionError.png]]
 
 Pada kasus kedua, terjadi error di tengah berjalannya program (`ZeroDivisionError: division by zero`). Error ini terjadi karena kita 'tidak menyangka' bahwa ada suatu kasus yang tidak terduga (yaitu pembagian oleh 0 -> tidak terdefinisi), yangmana menyebabkan proses interpretasi kode program dihentikan. Kejadian ini dinamakan dengan `Runtime Error`.  Selain error di atas, ada banyak kondisi lain yg menyebabkan error juga, seperti:
 
