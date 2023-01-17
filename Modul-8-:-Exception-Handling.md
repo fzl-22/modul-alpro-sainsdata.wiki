@@ -2,7 +2,7 @@
 
 Kunci dalam membangun algoritma adalah dengan menuliskan detail langkah-langkah yang dilakukan secara hati-hati. Walaupun algoritma telah ditulis dan dapat berjalan, terkadang terdapat suatu kondisi tertentu yang dapat membuat kode program gagal dijalankan atau berhenti di tengah proses eksekusi. Contoh sederhananya adalah adalah seperti kasus berikut:
 
-Kita ingin menampilkan hasil pembagian dari suatu bilangan bulat $N$ dengan setiap bilangan bulat $i$ yang memenuhi $a\leq i<b$. Untuk menyelesaikan masalah tersebut, kita bisa membuat algoritma berikut:
+Kita ingin menampilkan hasil pembagian dari suatu bilangan bulat $N$ dengan setiap bilangan bulat $i$ yang memenuhi $a \leq i<b$ . Untuk menyelesaikan masalah tersebut, kita bisa membuat algoritma berikut:
 
 `````Python
 N = int(input("Masukkan N: "))
