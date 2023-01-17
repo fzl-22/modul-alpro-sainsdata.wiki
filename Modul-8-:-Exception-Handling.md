@@ -158,6 +158,7 @@ Nilai c adalah 0.5
 Dapat dilihat output nilai c hanya akan dikeluarkan ketika tidak terjadi error sama sekali, sehingga ouput terlihat lebih rapi 👍🏿 mantap!!!
 
 Kembali pada tabel jika dilihat terdapat banyak jenis dari error runtime yang terjadi, dengan begitu banyaknya jenis runtime error apakah kita perlu menuliskan semua jenis exception tersebut?🤔 TENTU TIDAK!!!
+
 Kita dapat menuliskan satu exception saja untuk menampung banyak exception seperti contoh pertama. Dengan menggunakan satu exception atau beberapa exception keduanya sama sama hanya akan menangkap error runtime pertama yang muncul. Namun, pada contoh pertama pesan yang dikeluarkan adalah pesan yang kita buat sendiri sehingga bagaimana cara agar pesan yang dikeluarkan menyesuaikan dengan error runtime yang terjadi? perhatikan kode program di bawah ini : 
 
 ``````Python
