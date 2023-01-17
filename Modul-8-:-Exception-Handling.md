@@ -51,9 +51,157 @@ Kode program di atas akan menghasilkan output berikut:
 Dapat dilihat pada saat $i=0$, tidak terjadi error pada program sehingga dapat berjalan dengan baik hingga akhir. Hal ini karena interpreter akan mencoba perintah di dalam statement `try` terlebih dahulu (yaitu perintah yang berpotensi menghasilkan error). Apabila perintah tersebut benar-benar menghasilkan error, maka perintah di dalam statement `try` akan 'dikecualikan', lalu interpreter akan menjalankan perintah yang ada pada statement `except`.
 
 # Exception Handling
+## Try Except
+`Try Except` merupakan salah satu exception handling yang bertugas untuk menangani `Runtime Error` atau error yang terjadi selama program itu dijalankan. `Try Except` terdiri dari 2 bagian yaitu `Try` dan `Except`.
+1. Try, merupakan bagian yang menandakan bahwa blok program yang dimuatnya adalah suatu kode program yang memiliki kemungkinan terjadinya runtime error.
+2. Except, merupakan bagian yang menandakan bahwa blok program yang dimuatnya adalah kode program yang akan dijalankan ketika error runtime terjadi pada try.
 
+Try dan Except dapat dituliskan seperti berikut : 
+``````Python
+try:
+  suspicious code
+except :
+  code yang akan dijalankan ketika error runtime terjadi
+``````
+Contoh dari penerapan `Try and Except` dapat dilihat pada kode program di bawah ini : 
 
+``````Python
+def hitung(a, b):
+    try:
+        return a / b
+    except ArithmeticError:
+        print("Pembaginya diperhatikan ya kak :)")
 
+while (True):
+    try:
+        c = hitung(int(input("Masukkan angka a : ")),
+                   int(input("Masukkan angka b : ")))
+    except ValueError:
+        print("Tipe datanya dilihat lagi kak :)")
+    print(c)
 
+``````
+Output : 
+``````
+Masukkan angka a : 3
+Masukkan angka b : 0
+Pembaginya diperhatikan ya kak :)
+None
+Masukkan angka a : 1
+Masukkan angka b : c
+Tipe datanya dilihat lagi kak :)
+None
+``````
+Pada kondisi di atas terdapat tambahan pada bagian `Except` yaitu jenis dari error runtime yang terjadi, menambahkan hal tersebut bertujuan untuk menspesifikkan jenis error runtime yang ditangkap oleh except. Jenis-jenis error runtime sendiri ada beragam seperti yang dituliskan pada tabel di bawah ini : 
+|Jenis Error Runtime|Deskripsi|
+|-------------------|---------|
+|ZeroDivisionError|nilai pembagi adalah 0|
+|ValueError|Operasi memungkinkan untuk dilakukan dengan tipe data tersebut namun tidak dengan nilai tersebut|
+|TypeError|Operasi tidak memungkinkan dengan tipe data tersebut|
+|IOError|Tidak dapat membuka file eksternal|
+|NameError|Nama dari element yang dipanggil tidak ada|
+|IndexError|Pengaksesan terdapat suatu index list atau array tidak dapat dilakukan|
 
+Berdasarkan tabel di atas kita mengetahui bahwa run time error memiliki banyak jenis, untuk itu kita dapat menggunakan beberapa except pada satu try untuk menangkap beberapa jenis error runtime yang berpotensi terjadi. Contoh dari implementasi dari hal tersebut dapat dilihat pada kode program berikut : 
 
+``````Python
+while (True):
+    try:
+        c = int(input("Masukkan angka A : ")) / \
+            int(input("Masukkan angka B : "))
+    except ZeroDivisionError:
+        print("Pembaginya tolong diperhatikan ya kak <3")
+    except ValueError:
+        print("Inputnya tolong diperhatikan ya kak <3")
+    print(f'nilai C adalah {c}')
+``````
+Output : 
+``````
+Masukkan angka A : 1
+Masukkan angka B : 2
+Nilai c adalah 0.5 
+Masukkan angka A : 2
+Masukkan angka B : c
+Inputnya tolong diperhatikan ya kak <3
+Nilai c adalah 0.5
+Masukkan angka A : 3
+Masukkan angka B : 0
+Pembaginya tolong diperhatikan ya kak <3
+Nilai c adalah 0.5
+``````
+Dapat dilihat pada output di atas bahwa pesan error runtime yang dioutputkan dapat disesuaikan dengan error runtime yang terjadi dan program tetap berjalan/tidak berhenti ketika terjadi error. Exception yang dituliskan tidak terbatas 2 tetapi dapat dituliskan sebanyak mungkin. Namun, pada setiap perulangan meskipun terjadi salah pada input, nilai c tetap dikeluarkan dengan nilai bernilai sama seperti sebelum terjadi error. Mungkin bagi beberapa orang hal tersebut kurang enak dilihat, untuk itu pada `Try Except` dapat ditambahkan `Else` yaitu blok program yang akan dieksekusi ketika tidak terjadi error sama sekali. Contoh dari else dapat dilihat pada kode program di bawah : 
+
+``````Python
+while (True):
+    try:
+        c = int(input("Masukkan angka A : ")) / \
+            int(input("Masukkan angka B : "))
+    except ZeroDivisionError:
+        print("Pembaginya tolong diperhatikan ya kak <3")
+    except ValueError:
+        print("Inputnya tolong diperhatikan ya kak <3")
+    else:
+        print(f'Nilai c adalah {c}')
+``````
+Output : 
+``````
+Masukkan angka A : 1
+Masukkan angka B : 0
+Pembaginya tolong diperhatikan ya kak <3
+Masukkan angka A : 1
+Masukkan angka B : c
+Inputnya tolong diperhatikan ya kak <3
+Masukkan angka A : 1
+Masukkan angka B : 2
+Nilai c adalah 0.5 
+``````
+Dapat dilihat output nilai c hanya akan dikeluarkan ketika tidak terjadi error sama sekali, sehingga ouput terlihat lebih rapi 👍🏿 mantap!!!
+
+Kembali pada tabel jika dilihat terdapat banyak jenis dari error runtime yang terjadi, dengan begitu banyaknya jenis runtime error apakah kita perlu menuliskan semua jenis exception tersebut?🤔 TENTU TIDAK!!!
+Kita dapat menuliskan satu exception saja untuk menampung banyak exception seperti contoh pertama. Dengan menggunakan satu exception atau beberapa exception keduanya sama sama hanya akan menangkap error runtime pertama yang muncul. Namun, pada contoh pertama pesan yang dikeluarkan adalah pesan yang kita buat sendiri sehingga bagaimana cara agar pesan yang dikeluarkan menyesuaikan dengan error runtime yang terjadi? perhatikan kode program di bawah ini : 
+
+``````Python
+while (True):
+    try:
+        c = int(input("Masukkan angka A : ")) / \
+            int(input("Masukkan angka B : "))
+    except Exception as e:
+        print(e)
+    else:
+        print(f"Nilai C adalah {c}")
+``````
+Output : 
+``````
+Masukkan angka A : 1
+Masukkan angka B : c
+invalid literal for int() with base 10: 'c'
+Masukkan angka A : 2
+Masukkan angka B : 0
+division by zero   
+Masukkan angka A : 1
+Masukkan angka B : 2
+Nilai C adalah 0.5
+``````
+Dapat dilihat di atas bahwa output dari exception akan menyesuaikan dengan error runtime yang terjadi, sehingga kita tidak perlu menuliskan seluruh jenis exception.
+## Raise
+Jika pada `Exception Handling` sebelumnya yaitu Exception yang terjadi adalah kondisi error yang telah ditentukan oleh python, maka bagaimana jika kita ingin membuat kondisi error sesuai dengan kebutuhan kita?🤔 untuk menjawab kebutuhan tersebut maka digunakanlah `Raise`. Dengan menggunakan `raise` kita dapat membuat error runtime kita sendiri. Contoh dari raise dapat dilihat pada kode program berikut : 
+
+``````Python
+while (True):
+    try:
+        umur = int(input("Masukkan umur : "))
+        if umur < 0 or umur > 120:
+            raise ValueError("Umur tidak valdi")
+    except Exception as e:
+        print(e)
+    else:
+        print("Umur tercatat")
+``````
+Output : 
+``````
+Masukkan umur : 150
+Umur tidak valdi
+Masukkan umur : 50
+Umur tercatat
+``````
+Dapat dilihat ketika input melebihi 120 maka akan dioutputkan raise error runtime yang ditentukan.
