@@ -6,3 +6,4 @@
 * [Modul 5 : Lambda Function dan Built-In Function](https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/wiki/Modul-5-:-Lambda-Function-&-Built-In-Function)
 * [Modul 6 : List](https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/wiki/Modul-6-:-List-dan-Array)
 * [Modul 7 : Array](https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/wiki/Modul-7-:-Array)
+* [Modul 7 : Exception Handling](https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/wiki/Modul-8-:-Exception-Handling)
