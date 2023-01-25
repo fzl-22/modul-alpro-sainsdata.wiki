@@ -4,6 +4,6 @@
 * [Modul 3 : Perulangan](https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/wiki/Modul-3-:-Perulangan)
 * [Modul 4 : Fungsi dan Rekursi](https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/wiki/Modul-4-:-Fungsi-dan-Rekursi)
 * [Modul 5 : Lambda Function dan Built-In Function](https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/wiki/Modul-5-:-Lambda-Function-&-Built-In-Function)
-* [Modul 6 : List](https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/wiki/Modul-6-:-List-dan-Array)
+* [Modul 6 : List](https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/wiki/Modul-6-:-List)
 * [Modul 7 : Array](https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/wiki/Modul-7-:-Array)
 * [Modul 8 : Exception Handling](https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/wiki/Modul-8-:-Exception-Handling)
