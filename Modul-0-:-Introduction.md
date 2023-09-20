@@ -34,6 +34,12 @@ Anaconda seperti tas perkakas bagi para ilmuwan data dan pengembang ilmiah. Sama
 3. Aktifkan environment dengan command conda activate nama_env seperti di bawah ini
 ![image](https://github.com/fzl-22/modul-alpro-sainsdata/assets/94579033/46e017dc-eead-4fb2-9529-0f5dd3fc9723)
 
+# Instalisasi JupyterLab (Opsional)
+Setelah environment aktif maka kita dapat menginstall berbagai alat atau library di dalam environment tersebut. Salah satunya adalah Jupter Lab, untuk menginstal jupter lab dapat dilakukan dengam command `conda install -c conda-forge jupyterlab` kemudian tekan 'y' ketika diminta. Setelah selesai teman teman dapat menjalankan jupyter lab dengan menekan `jupyter lab`.
+
+![image](https://github.com/fzl-22/modul-alpro-sainsdata/assets/94579033/14ededab-2844-4f7a-9fa2-514bc9ae7c3a)
+
+
 
 
 
