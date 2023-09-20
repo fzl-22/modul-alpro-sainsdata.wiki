@@ -27,6 +27,14 @@ Anaconda seperti tas perkakas bagi para ilmuwan data dan pengembang ilmiah. Sama
 ![image](https://github.com/fzl-22/modul-alpro-sainsdata/assets/94579033/c3a77702-86a0-4216-8f6a-104210908c7a)
 ![image](https://github.com/fzl-22/modul-alpro-sainsdata/assets/94579033/a1f8a07c-9d4a-409a-a937-793a0bec83c2)
 
+# Membuat Environment
+1. Buka Anaconda Prompt
+2. Buat Environment baru dengan command conda create --name nama_lingkungan python=versi_python
+![image](https://github.com/fzl-22/modul-alpro-sainsdata/assets/94579033/58eec1c0-5a45-4238-8647-f8e615710c51)
+3. Aktifkan environment dengan command conda activate nama_env seperti di bawah ini
+![image](https://github.com/fzl-22/modul-alpro-sainsdata/assets/94579033/46e017dc-eead-4fb2-9529-0f5dd3fc9723)
+
+
 
 
 
