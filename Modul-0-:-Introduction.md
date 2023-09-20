@@ -5,7 +5,7 @@ Implementasi dari algoritma sudah sangat sering kita temui bahkan selalu kita la
 
 ![image](https://github.com/fzl-22/modul-alpro-sainsdata/assets/94579033/5366bd70-b938-4f9c-8eea-bf560bfb4b0f)
 
-Contoh di atas menggambarkan algoritma dalam kehidupan sehari hari. Terdapat tiga komponen utama dalam algoritma yaitu : 
+Contoh di atas merupakan algoritma dalam kehidupan sehari hari. Terdapat tiga komponen utama dalam algoritma yaitu : 
 1. Input, data atau informasi yang diperlukan oleh algoritma atau program komputer untuk melakukan pengolahan
 2. Process, langkah-langkah atau operasi yang dilakukan pada data input untuk menghasilkan output yang diinginkan atau melakukan tugas tertentu.
 3. Output, hasil atau data yang dihasilkan setelah proses atau pemrosesan data yang dilakukan oleh algoritma atau program.
