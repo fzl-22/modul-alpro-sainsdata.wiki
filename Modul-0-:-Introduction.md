@@ -19,8 +19,7 @@ Selain berkenalan dengan Text Editor kita akan berkenalan dengan **Anaconda**. P
 Anaconda seperti tas perkakas bagi para ilmuwan data dan pengembang ilmiah. Sama seperti tas perkakas berisi berbagai alat yang diperlukan untuk berbagai pekerjaan perbaikan atau konstruksi, Anaconda berisi berbagai alat, pustaka, dan modul yang diperlukan untuk tugas-tugas di dunia data science dan pengembangan ilmiah. Seperti tas perkakas yang memungkinkan seseorang untuk dengan cepat mengakses dan menggunakan alat yang sesuai untuk pekerjaan tertentu, Anaconda menyediakan akses mudah dan terorganisir ke alat-alat seperti Python, NumPy, pandas, dan Jupyter Notebook, memungkinkan para pengguna untuk dengan efisien mengejar proyek-proyek mereka dalam ilmu data dan analisis.
 
 # Instalisasi Anaconda 
-1. Download Anaconda pada link berikut [Anaconda Download](https://www.anaconda.com/download)
-2. 
+1. Download Anaconda pada link berikut [Anaconda Download](https://www.anaconda.com/download) 
 ![image](https://github.com/fzl-22/modul-alpro-sainsdata/assets/94579033/9c83450c-2f5c-46a0-b464-a2e0dec7ee78)
 ![image](https://github.com/fzl-22/modul-alpro-sainsdata/assets/94579033/2bebfa64-54ec-4c62-a4e5-389d497b5e27)
 ![image](https://github.com/fzl-22/modul-alpro-sainsdata/assets/94579033/5b9e4f4b-3b6d-4fb0-9f13-69fef4b110f3)
