@@ -157,6 +157,18 @@ Nilai c adalah 0.5
 ``````
 Dapat dilihat output nilai c hanya akan dikeluarkan ketika tidak terjadi error sama sekali, sehingga ouput terlihat lebih rapi 👍🏿 mantap!!!
 
+Jika else hanya terbatas pada kondisi apabila tidak terjadi error sama sekali maka ada satu keyword lagi yang akan selalu dieksekusi apabila kode diijalankan yaitu keyword `finally`. Perhatikan kode di bawah ini:
+```python
+try:
+    result = 10 / 2
+except ZeroDivisionError:
+    print("Tidak dapat melakukan pembagian dengan nol")
+else:
+    print("Hasil pembagian:", result)
+finally:
+    print("Selalu dieksekusi, apakah ada exception atau tidak")
+```
+
 Kembali pada tabel jika dilihat terdapat banyak jenis dari error runtime yang terjadi, dengan begitu banyaknya jenis runtime error apakah kita perlu menuliskan semua jenis exception tersebut?🤔 TENTU TIDAK!!!
 
 Kita dapat menuliskan satu exception saja untuk menampung banyak exception seperti contoh pertama. Dengan menggunakan satu exception atau beberapa exception keduanya sama sama hanya akan menangkap error runtime pertama yang muncul. Namun, pada contoh pertama pesan yang dikeluarkan adalah pesan yang kita buat sendiri sehingga bagaimana cara agar pesan yang dikeluarkan menyesuaikan dengan error runtime yang terjadi? perhatikan kode program di bawah ini : 
@@ -184,6 +196,16 @@ Masukkan angka B : 2
 Nilai C adalah 0.5
 ``````
 Dapat dilihat di atas bahwa output dari exception akan menyesuaikan dengan error runtime yang terjadi, sehingga kita tidak perlu menuliskan seluruh jenis exception.
+
+Namun, jika ingin menuliskan error secara bersamaan dapat dilakukan seperti kode berikut:
+```python
+try:
+    # Kode yang mungkin menyebabkan exception
+    result = int("abc") / 0
+except (ValueError, ZeroDivisionError) as e:
+    print(f"Exception terjadi: {e}")
+```
+
 ## Raise
 Jika pada `Exception Handling` sebelumnya yaitu Exception yang terjadi adalah kondisi error yang telah ditentukan oleh python, maka bagaimana jika kita ingin membuat kondisi error sesuai dengan kebutuhan kita?🤔 untuk menjawab kebutuhan tersebut maka digunakanlah `Raise`. Dengan menggunakan `raise` kita dapat membuat error runtime kita sendiri. Contoh dari raise dapat dilihat pada kode program berikut : 
 
@@ -206,3 +228,4 @@ Masukkan umur : 50
 Umur tercatat
 ``````
 Dapat dilihat ketika input melebihi 120 maka akan dioutputkan raise error runtime yang ditentukan.
+
