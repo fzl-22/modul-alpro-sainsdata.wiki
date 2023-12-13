@@ -230,13 +230,15 @@ Umur tercatat
 Dapat dilihat ketika input melebihi 120 maka akan dioutputkan raise error runtime yang ditentukan.
 
 # Membuat Exception Kustom
-Selain menggunakan error yang telah ada, kita dapat membuat error kita sendiri. Adapun untuk membuat error tersebut dapat digunakan dengan cara di bawah ini:
+Selain menggunakan error yang telah ada, kita dapat membuat error kita sendiri. Kita dapat membuat exception kustom dengan mendefinisikan kelas baru yang mewarisi dari kelas Exception atau kelas exception lainnya. Biasanya, disarankan untuk menggunakan kelas Exception sebagai dasar untuk exception kustom. Adapun untuk membuat error tersebut dapat digunakan dengan cara di bawah ini:
 ```python
 class MyCustomError(Exception):
     def __init__(self, message="Pesan default exception kustom"):
         self.message = message
         super().__init__(self.message)
 ```
+
+
 Untuk melakukan implementasi dari custom error tersebut dapat dilakukan dengan cara seperti berikut:
 ```python
 try:
