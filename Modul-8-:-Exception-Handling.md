@@ -229,3 +229,36 @@ Umur tercatat
 ``````
 Dapat dilihat ketika input melebihi 120 maka akan dioutputkan raise error runtime yang ditentukan.
 
+# Membuat Exception Kustom
+Selain menggunakan error yang telah ada, kita dapat membuat error kita sendiri. Adapun untuk membuat error tersebut dapat digunakan dengan cara di bawah ini:
+```python
+class MyCustomError(Exception):
+    def __init__(self, message="Pesan default exception kustom"):
+        self.message = message
+        super().__init__(self.message)
+```
+Untuk melakukan implementasi dari custom error tersebut dapat dilakukan dengan cara seperti berikut:
+```python
+try:
+    # Kondisi tertentu yang memerlukan exception
+    raise MyCustomError("Ini adalah contoh exception kustom")
+except MyCustomError as ce:
+    print(f"Exception kustom terjadi: {ce}"
+```
+Untuk contoh studi kasusnya dapat dilihat pada contoh di bawah ini:
+```python
+class InvalidInputError(Exception):
+    def __init__(self, input_value):
+        self.input_value = input_value
+        super().__init__(f"Nilai input tidak valid: {input_value}")
+
+def process_input(input_value):
+    if not isinstance(input_value, int):
+        raise InvalidInputError(input_value)
+    return input_value * 2
+
+try:
+    result = process_input("bukan angka")
+except InvalidInputError as iie:
+    print(f"Exception kustom terjadi: {iie}")
+```
